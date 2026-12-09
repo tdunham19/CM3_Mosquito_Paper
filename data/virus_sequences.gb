@@ -1,0 +1,1047 @@
+LOCUS       PV646265               12887 bp    cRNA    linear   ENV 21-MAY-2025
+DEFINITION  MAG: Aedes anphevirus isolate Poza Rica cRNA sequence.
+ACCESSION   PV646265
+VERSION     PV646265.1
+DBLINK      BioProject: PRJNA1260027
+            BioSample: SAMN48384945
+            Sequence Read Archive: SRR33466369
+KEYWORDS    ENV; Metagenome Assembled Genome; MAG.
+SOURCE      Aedes anphevirus (mosquitoe metagenome)
+  ORGANISM  Aedes anphevirus
+            Viruses; Riboviria; Orthornavirae; Negarnaviricota;
+            Haploviricotina; Monjiviricetes; Mononegavirales; Xinmoviridae;
+            Gylbovirus; Gylbovirus aagae.
+REFERENCE   1  (bases 1 to 12887)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Viruses that persistently infect colonized Aedes aegypti are
+            transmitted to offspring with high efficiency
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 12887)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-MAY-2025) Department of Microbiology, Immunology, and
+            Pathology, Colorado State University, 200 West Lake St, 1682 Campus
+            Delivery, Fort Collins, CO 80523, USA
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Spades v. 3.15.4
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..12887
+                     /organism="Aedes anphevirus"
+                     /mol_type="viral cRNA"
+                     /isolate="Poza Rica"
+                     /isolation_source="mixed sex pool of adult Aedes aegypti
+                     mosquitoes in a laboratory colony"
+                     /host="Aedes aegypti"
+                     /db_xref="taxon:2230910"
+                     /environmental_sample
+                     /geo_loc_name="USA"
+                     /collection_date="Jul-2022"
+                     /collected_by="T. Dunham"
+                     /metagenome_source="mosquitoe metagenome"
+                     /note="metagenomic"
+     CDS             159..1487
+                     /codon_start=1
+                     /product="nucleoprotein"
+                     /protein_id="XTQ03823.1"
+                     /translation="MAKVVDERYLQEISLIAPIREDNFTNYEFTEVIYRKGAASYLLN
+                     IGIHKETEERAVPGYDHQSLCAALGKICPFKGERSIPKGVSDASVTILNPQRIRELSQ
+                     VLAALPKIKLFDETGGINISILLALLRWIPGMDGVHLSYLAARDEGVAIAEGDLVFRI
+                     MVAVYPEFDGKSPTSSYARHTTATMICAAYAVLLMVIKTINANAVNQLDIFIDRRIRA
+                     LCHTLGLSGKSIDWENKIKPLLDEEELRKLNEELGFFPRLKKVIFVPVIDMLTPELQH
+                     MNLIFQETSMTIFSLIAEFWMTSDITRLHVSPLVLVELPKWQKTMHQLVALYGTSWRF
+                     YKLIDPRGTLTAQSNFRTLGCAALSWKRLNTIQSGQTSLAQLQGVKINPEFEKLASIK
+                     LKPEFVGTNAKSYLEIVKGLLQDQSPYINMNWSRIVKAISDGEWVEGRDF"
+     CDS             1634..1942
+                     /codon_start=1
+                     /product="small TMD protein"
+                     /protein_id="XTQ03824.1"
+                     /translation="MSVIAALWASGSVTFYRFLDHLIKSLNGGIMFDPQPDGSLFGPP
+                     RIHLMSVSSEGLAILGTIALAACIGFLIDNWHEYVTRQRFRERVRSRLSRVDYYTPNE
+                     "
+     CDS             2113..3684
+                     /codon_start=1
+                     /product="hypothetical protein"
+                     /protein_id="XTQ03825.1"
+                     /translation="MERVDYKGLDYVGMLSAGLIPPPIGTLRSKKKTFKKMAALWSLA
+                     CCIRSTEGLEQRAYIVRGATLTCGAESEDFQLETMVAVVSRDVGLSEDDTYLLSDLVA
+                     SGERKDAISACYRWTADSRKFDVNLPDIPITGSVMAQRWLREVSEHMASVLYPDDTTT
+                     DPLSNAHLPPDKWDSDLSTRRSVSGDDEGSVSSDNLEECASSGSLTSPVKAISKPDTS
+                     LPGQDNPEDCPILREGPKVLRPTDPGEREEFQRQVIGCLGAYSASLVRQAIQEQADDN
+                     QRIVQMDTDILMRMIKEEVDMINDCTRARQYLCQVYDALHDQRIPYMKHIASYREDMA
+                     MRCHVLEKALWEIVTARGNGSGVPQIWDKVLLGEMYARYYPAHAELMRSANHVADIDQ
+                     VWRNVNNMIISEIKNTGNYDHKDVRDNIPLTKDEVLTAIKKAAEVPDSLKSILTAGVD
+                     KIQLIADKFVSGSRPLEKETVESLLVDRRSSVCAPLDSDPVTRSESSVTVRSKRTPEE
+                     EAELIRAFNERMDRM"
+     CDS             3759..5702
+                     /codon_start=1
+                     /product="glycoprotein"
+                     /protein_id="XTQ03826.1"
+                     /translation="MQLFNSSRKSSITFVMLGLTTLFVLVVIRATAVFCLTAFDCNSK
+                     SINLTSISLVTTPSCDVSHKNITYEQINIAVTQSTERYELPFFRCHVESRSVMGRCGR
+                     TIDTFHNAGLFSEIVRVDRHECDVMHKKKVFRIVKEGAFSDIQLSPDGQTRYAYVSRG
+                     FVSPDGSCTPGADLVKNGREYDRPLINTELTITISTGTSIVSVEESQIRFPNGKSCKL
+                     QEESCFDADYGDVFWSVPTPSCDESESEKSLVYEGPGTLVRDVNGNSTIEYIHVHYSG
+                     YDFQVLLQSRQELICGYRSFYTEHPRLFVTLLSVNGPKFPLKRRVTAVDVSLLNFVNS
+                     KLVYSFRHIKQEVSRLFDLFNQDRCQSHNRITQNLLSIALLSPQEFAYTYGGPGHTAV
+                     SRGEVIYLAQCRPVAVVPDLNVTGCYNELPVVYNNETMFMTPRSRILINVGTPLKCLP
+                     DLLPKYYLNENWYVKTDHGLIETKPPQTIAPTTLDYEFRELSGISGGGLYRADIIQKY
+                     QAALISPMVEAVISTRVVDSLRGEVQLPSGYHYTSAFSPLDYESIKSKVGGFWDRFTE
+                     SAVRAGGWFGFVLIVFGIYKFCLYVVTTVINFMHVRHDVGTLWAIPICLFDVLCNLVF
+                     HGRIWKGEPPAESVELEEILPNE"
+     CDS             5821..6039
+                     /codon_start=1
+                     /product="putative ZnF protein"
+                     /protein_id="XTQ03827.1"
+                     /translation="MCKLAFRSFIIIGIGSKCGIIIKTRQLQIMPVSIACAHCHYPID
+                     IQSVGAPSDVGINCKMCGKTSYVINAPS"
+     CDS             6295..12399
+                     /codon_start=1
+                     /product="RNA-dependent RNA polymerase"
+                     /protein_id="XTQ03828.1"
+                     /translation="MANEVWCCEDEDWEINCEEMRYLANDVTYQEEATGQRRMTACIP
+                     GHLASPIYGEEVDMLMSGKKIRRSCYRHRKVRAHIEQCTSFRELTDPMGSLELWIMGR
+                     PISKSTVDMRIKCMMQGAVTWKIQKTSFLKPLEHLVSSKETLDHCDSVISRIRSSINS
+                     LRVDLENMIRVEAIKDAICFKEIEMGSFIQHMGGKFERELSIIPMRGKLYLLPTNLLL
+                     CALDKMQAMFPLKLNWLISDILERYPGLSILKTGSEILGKFKKLRSIRQEGYHSFLAA
+                     WEPLVVGDTIRQPGDLGNLALYVHQRSSMEDHLRVTKSPLKIEDLLPRTEGGENERRM
+                     FLELTGIAKMTGYPILKADKLLDQLREHGTRYPETIEPTVVNTVVAICRRDWMLSYFR
+                     KKGCYPKLVSYPVEFKGFIDKNKEPQEKYMTMYDLWGSVTFGKTLNFNYSPDLAEITK
+                     DSACAVEFQEWPSTFDRCAFQYLYDKDPPRTPRVKSHRRVIDAFITAEPDLLKKEMNK
+                     RERGAMDMKDKIIIQCGKELELKEDTGRAFTKQTATQRYFQVSLESNTADGIFPYVDE
+                     QSMTESETAIANKHMSQVKAMGGTSEFVSLDLTKWCLRHRQVMIRPIGRMYDEIFGLN
+                     GIYENSHLFFCGVPTFCNNRFSPPDYDSQGPIPGPFYLEDFCGGCEGMHQKKWTHFTI
+                     GVIKLALERCKMKGTIMGQGDNQVILLHYSMEDLPNKDVMRAAFLRTCETYFEAVGHR
+                     LKPQETWYSSKLHEYGKQRIYNGMSITMATKKATKCIPDINDGLFSIPSSISTLNTTT
+                     ESIAKGSIDPDAAFLMNQMLVANYLCRRKLNFDCSMNPEDAVATSLLFPADFGGLPLS
+                     TYSSHAVRGHDDPVTTWLGIAMTLKEHFPARYRTVMNVWRMRPNSPASSALERTRLYE
+                     DPFSLNIRSLPSAESEIRQHTLAFLKSAAVTNPCIKKLYSTDVSVSYSELIRILDTME
+                     PCYPQFANAILKDSNAGIGKMLQAKLTNSKTIEKATVSYTQVSLIDLIKEKNAELSRE
+                     LSRRLSSNNFSTNTRYFSVICPYELAEKLRKDSWGKNFIGLSKAPYYHQVVLKDIDAA
+                     TEDERNRSIVIKLSDQAREGHPYFSTGFGPYKPYVGSRTKEKVTKPTIDLTEKTSYTR
+                     AFKRLGKLKTWLQIISAPNLTSLIDRLLCEKLELIVLPDCADDISGVFAKIRSGNIFH
+                     RLSTDVERSSAQINSLVTIPSHFSQSSNLLQGMSQDGEDYSIFFQKIYAENMAALSLG
+                     SRIKPGSLPPVCVAILQCRSCTHVLPDPDFDIKPQNVTVETPIMLDSKSTPVLPASNL
+                     DTSLLFNISIGLDLAQNVDDNFKANHQGHTSFSSTVVVKKGKVSVNDFKRCDLLVILL
+                     SMIYYSTHCHRILFGRDELLRKSSNDLSFSYVADLITESDRREALFELLGREVSEHTM
+                     VTKSERMSAYIARSILPFYKTNIEIVVQKILPIQFLEDMRSWRLKHAVLALIGFCRQN
+                     RLYPKVDEGTRQNALMWNMYQVKKAFGVKHTVVRIARESILTEWRAAPTITYRPPTAA
+                     RREVFLPDTAYPLAEADAYHRLRFLNQQGPLCYPFLSFLSRSIVFISSAASKYLECLA
+                     AVRFFDNHKYKDGVVLSLAEGSGGVQNTLLTLLPNSEGMYNTWMNPNIDNRDCATDVK
+                     APACVVSGLTGVARSHELAFGETNILSHSFLEKLERCCKDKNILVVTMDAESMMHSTN
+                     IEFVDKLFPVVLGFHPLIVIFKMFNYGSLGDQIKGVRGMYPDYDFVFFKPISSNPVGR
+                     EIFLIGARLGEGMALDPLKRNEYTQLSYTGNLSGLDSLSFESYVGVSLRMRSYFSSFF
+                     VMASASYGDRPLVEGACGLICRIQLAALSASIDRVHNNEDDPDVHTVIRACGTNEWLS
+                     NKLPDYTFLQIMFSYPSMTLKQMLATLEKCSLTGRMREFRAAMGNTEVQIPLLKINIS
+                     GGDFLEKWKDVKFYMRNWGGTCRCTFNVRVIPHGVRSLSFHIDKSLEDSGVLPMGQRI
+                     RLTQRSKERFNPPILSLE"
+ORIGIN      
+        1 accgcaaaaa cataaaaacc ataggttctg aattagtagt ggcgggctta gtatcactta
+       61 tatacttgaa cctagtacgg tgttactctg aataaacccg ctagttagaa atcatacgat
+      121 atttcgcaga tttcgaacac cttaaattgt aacacaagat ggcaaaggtt gtagacgagc
+      181 gatatctcca agagataagc ctaattgcac cgatcaggga agacaatttc acaaattacg
+      241 agttcacgga ggttatctac cgaaaaggag cggcctcata cttgttgaac attgggattc
+      301 acaaggagac agaagaaagg gctgtgccgg gatacgatca ccaatctctt tgcgcggcac
+      361 tcgggaagat ctgcccattt aagggggagc gatctatccc taagggtgta tctgatgcat
+      421 cagttacgat cctgaaccct caacggatta gagaactatc gcaggtcctt gctgcattgc
+      481 ccaagataaa actcttcgat gaaactgggg ggatcaacat ctctatattg ctagcactcc
+      541 tgcggtggat tcccggtatg gatggtgtcc acctctcata tctggctgcg cgagacgagg
+      601 gggtagctat agctgagggc gatctggtct tcaggatcat ggttgctgtg tatcccgagt
+      661 ttgacggaaa gagccctacc tcttcgtacg cgagacatac gactgctaca atgatctgcg
+      721 cagcatacgc tgtgctgtta atggttatca agaccatcaa cgccaatgca gtgaatcagc
+      781 tagacatttt tatcgatcgc agaataaggg ctctctgtca tactctcggt ctctcaggta
+      841 aatccattga ctgggagaac aagatcaagc ctctgcttga cgaagaagag ctgcgcaaat
+      901 taaacgagga gttaggattc ttcccacgcc tgaagaaggt catctttgtc cctgtcatcg
+      961 atatgctgac tcctgaattg cagcatatga atttaatatt tcaggaaaca tcgatgacca
+     1021 tattctcgct catagctgag ttttggatga cgtctgatat aacgagacta catgtctctc
+     1081 cactcgtgct tgtggagtta ccgaagtggc agaaaaccat gcatcaactt gtggccttgt
+     1141 acggtacatc atggaggttt tacaaattga ttgaccccag gggaacactc actgcccaga
+     1201 gcaacttccg tacgctgggg tgcgctgctc tatcctggaa gagactcaac actatccagt
+     1261 ccggccaaac atccttggct caattgcagg gggtcaagat caaccccgaa ttcgagaaac
+     1321 tggcatccat aaaattgaag ccggagttcg tgggcacaaa tgcaaaatcg tatttggaaa
+     1381 ttgttaaggg cctccttcag gaccagtccc cgtacatcaa catgaattgg tccaggatcg
+     1441 tgaaggctat ttcagatgga gagtgggttg aaggtagaga cttctaagcc tgcccacaga
+     1501 atatggtcta cttccatatc agaagatgca gaggagaggt catcgacacc aaacaccccc
+     1561 gcggtgtgta tccatacttt cacactgacc tatcagcgaa atttcataat aaaaaacccg
+     1621 ctagttacag atcatgtctg tcattgctgc attgtgggca tctgggagcg tgaccttcta
+     1681 caggttctta gaccacttga tcaagagcct taacgggggt ataatgttcg accctcagcc
+     1741 ggacggatct ctcttcggcc caccccgaat tcacttgatg agtgtgtcat cagaaggact
+     1801 tgccattctg gggacaatcg cattggctgc atgcattggg tttctcatag ataactggca
+     1861 tgagtatgtg actaggcaga ggtttcgcga gagggtaaga agccgattgt ctcgggtaga
+     1921 ctactatacc cccaatgagt gagtcatagc tcgccccaaa atcctcagtg ctcaaattgt
+     1981 gacccactgg gtatgtatga cacatgatag tgttgcatgt gagtgcgctt tattttctag
+     2041 ctgtgatatt tttatgtttt tattaataaa acccgccagt tacaaatcaa taagaggagt
+     2101 aacacaggaa cgatggaacg agtcgattat aaaggccttg attatgtagg aatgcttagt
+     2161 gctggcctca taccaccacc gattggaacc ttgaggagca agaaaaagac atttaagaag
+     2221 atggcagccc tctggtctct agcctgttgc ataagatcca ctgagggcct ggaacagcgt
+     2281 gcctatattg tccgcggagc aaccctaaca tgtggggctg agtcggagga tttccaacta
+     2341 gaaactatgg tagcggtggt gtcaagggat gttggtctta gtgaggatga cacatacctt
+     2401 ttatctgacc tggttgcgag cggggagaga aaggacgcta tatcagcctg ttacaggtgg
+     2461 actgcagata gtcgaaagtt tgatgtgaat ctgccggaca tcccgatcac tggatctgtt
+     2521 atggcacaga gatggctcag agaggtatct gagcacatgg caagtgttct ctatcctgat
+     2581 gatacgacaa ccgacccatt atctaatgct cacttacccc ctgacaagtg ggattcggat
+     2641 ctctctaccc ggaggtctgt atcaggagac gacgaaggaa gtgtatcatc cgacaacctg
+     2701 gaggagtgtg catcttctgg gagtctcaca tcaccggtta aggcgatctc caagcccgac
+     2761 acaagtctgc ctggccagga caaccctgag gattgtccaa tactccgtga gggacctaag
+     2821 gtcttgagac ctacggaccc gggtgagagg gaagaattcc agaggcaggt tattgggtgt
+     2881 ctaggggcct acagtgcgtc gttggttcgt caagcaattc aagagcaagc agacgataat
+     2941 cagcgtattg ttcagatgga tacagacatc ctaatgagaa tgataaagga agaagtggat
+     3001 atgataaacg attgcactcg agctaggcag tatctatgcc aagtctacga cgccctgcat
+     3061 gaccagcgaa tcccgtatat gaagcatatc gcctcttacc gtgaagatat ggctatgagg
+     3121 tgccatgtgc tagagaaggc tctctgggag atcgtcacag ccagagggaa tgggtcaggg
+     3181 gttccgcaaa tttgggataa ggtgcttttg ggtgagatgt atgcccggta ctaccccgca
+     3241 catgcagagc ttatgaggag tgcaaaccat gttgcggaca tcgatcaagt gtggaggaat
+     3301 gtcaacaaca tgatcataag tgaaataaaa aatacaggaa actatgacca caaggatgtc
+     3361 cgagacaaca taccacttac aaaggatgaa gtattaactg ccattaagaa ggcagcagag
+     3421 gtccctgact cccttaagtc catcctcacc gccggagtag acaagatcca gctcatagca
+     3481 gacaagtttg tctccgggtc ccgtcccctg gaaaaagaga cagtcgagag cttgctggtg
+     3541 gaccgtcgat ccagcgtctg tgccccattg gactccgacc ctgtaaccag gagtgaatct
+     3601 tcagttacag ttcgatcgaa gagaactccg gaggaagagg ctgagcttat tagggcattc
+     3661 aatgagagga tggatcgaat gtgaggcatc agtttgccag ctactccctt taataaaacc
+     3721 cgctagttag aaatcataag atttcgcacg tgttgcttat gcaattattc aattcttcca
+     3781 gaaagagctc cataacattc gtcatgctcg gcctgactac cctttttgtg ctggtggtca
+     3841 ttcgtgcgac ggcagtcttc tgcttaacag cattcgattg caattctaaa tcaataaatc
+     3901 taacatcaat ctctttggtt acaaccccaa gttgtgatgt ttctcataag aacatcacat
+     3961 acgaacaaat aaacattgca gtcacccaat caactgagcg ctatgagctc ccatttttca
+     4021 ggtgccatgt agaatctaga agcgtgatgg gcagatgcgg acgtaccatt gatacctttc
+     4081 ataatgcagg tctcttctca gagattgttc gcgttgacag gcatgagtgc gacgtcatgc
+     4141 acaaaaagaa agtcttcagg atcgtgaagg aaggtgcctt cagcgatata cagctaagtc
+     4201 cggatggaca aactcgctat gcatacgtta gtaggggctt cgtatccccg gatggatctt
+     4261 gtaccccagg tgcagacctt gtgaagaatg gaagagaata tgacaggccc ttaataaata
+     4321 cagagcttac catcacgata tcaacgggaa cgtctatcgt ctctgtcgaa gagagtcaga
+     4381 tcagattccc taatggcaag agttgcaagc tccaggaaga gtcttgcttc gacgcagact
+     4441 acggggatgt gttctggtcg gtcccaaccc cctcctgtga tgaatctgag tccgagaaga
+     4501 gtctagtcta tgaaggtccg ggaacgctag tacgagatgt aaatggaaac tcgactatcg
+     4561 agtacataca tgtccattat tctggctacg actttcaggt tttactccaa tctcgacagg
+     4621 aactcatatg cgggtaccgg tcattctaca cggaacaccc caggttgttc gtgacacttc
+     4681 tctctgtgaa tggaccaaag tttcctctga agagacgggt cacggcggta gatgtcagtt
+     4741 tgctcaattt tgtcaattct aaacttgtgt attcatttag gcatatcaag caagaggtta
+     4801 gtagactgtt cgacctattc aaccaggata ggtgtcaatc gcataacaga atcacccaaa
+     4861 acctcttgtc tattgccctt ctatctcccc aggaattcgc ctatacgtat ggggggccag
+     4921 gacacactgc cgtgtctcga ggcgaggtca tttatctcgc ccagtgtcgt ccggtggctg
+     4981 ttgttcccga cctcaatgtg accggatgtt ataacgaatt accagttgtt tataataacg
+     5041 aaacaatgtt tatgacaccc aggagtcgca tccttataaa cgttggaacc ccgctaaagt
+     5101 gcttgcccga cctgttgcca aaatactatt taaatgaaaa ttggtatgta aaaacagatc
+     5161 acggtctaat agaaacaaaa ccccctcaga ctatcgcacc aaccacccta gattatgagt
+     5221 ttagagaact atcaggaata tctggaggag ggctttatag ggcggacatt atccagaaat
+     5281 atcaggcagc actgatctcc ccgatggtcg aagctgtcat ctcgactcga gttgtggatt
+     5341 ctctaagagg agaagtgcaa ctcccctctg ggtaccacta cacatctgcc ttctcccccc
+     5401 tagattacga gagtatcaaa tcgaaggtgg gggggttctg ggaccgcttc acagagtctg
+     5461 ccgtccgggc aggggggtgg ttcggctttg tccttattgt atttggaata tataagttct
+     5521 gtttatatgt ggtgacaact gtaatcaact tcatgcatgt caggcacgat gtagggacac
+     5581 tctgggcaat ccctatttgt ctgttcgatg tattatgcaa tttggtgttc catgggagga
+     5641 tctggaaggg cgagcctcca gccgagagcg ttgagctcga agagattctt cccaatgagt
+     5701 gatcgtctgt aggaactgta tcttagcaag attaatcata atagtataac agtattaatc
+     5761 taatcctttt gggtgagtta taaccatcac ctatctgcct agacgtatct agtgcgatcc
+     5821 atgtgtaagt tagcctttag aagctttata ataataggca tcggaagcaa gtgtggtatc
+     5881 attataaaaa cccgccagtt acaaatcatg cctgtttcaa tagcttgtgc acattgccac
+     5941 tatcccattg acatccagtc agtgggtgct cccagtgatg ttgggataaa ctgcaagatg
+     6001 tgtggaaaaa catcatacgt aatcaatgcc ccatcttaac atgggtaggt agaaccgcca
+     6061 caccaagttc atatttatct tttgctcaag cacaatgcaa cctggcaaat gccttaatat
+     6121 atctatatat tttgaagatt atacatattg tgcagctaca ttatcatcac tgtgaggctt
+     6181 tttttcttta tttatatttg gctaatttat tcaatgtaca ggttctcttg cttataaaaa
+     6241 acccgccagt tacagatcac ttatcgtgta tttggaacat tgaaaatcga aaatatggcg
+     6301 aacgaagtct ggtgttgcga agatgaggat tgggagatta actgtgagga gatgagatat
+     6361 ttggcaaacg atgtcactta tcaggaggaa gcaactggtc agaggcgtat gacggcttgt
+     6421 attcctggtc acctggcatc ccccatttac ggagaagaag tcgatatgct gatgtccggc
+     6481 aagaagatca gaaggagctg ttatcgtcac cggaaggtgc gagcacacat cgaacagtgt
+     6541 acttcgttcc gggaacttac tgaccccatg ggaagtctgg aattgtggat tatggggagg
+     6601 cccatatcca agtcaactgt tgatatgagg atcaaatgta tgatgcaagg cgctgttacc
+     6661 tggaaaattc aaaaaacatc cttccttaag cctttagaac atttggtctc ttcaaaggaa
+     6721 acactggatc actgtgattc agttataagc agaatcaggt catcgattaa cagtcttaga
+     6781 gttgacttgg aaaacatgat cagggtggag gcgataaagg atgcaatatg cttcaaggag
+     6841 atagaaatgg gttctttcat ccagcacatg ggcggaaagt ttgaaaggga attgtccata
+     6901 atcccgatga gagggaaact atacctgttg cccacaaacc tgctcctttg tgccttggat
+     6961 aagatgcaag caatgtttcc actgaaactg aattggctca tatcggacat cctcgaacga
+     7021 tatccagggt tgagtattct caaaaccgga tctgaaatcc tcgggaagtt caagaagctc
+     7081 aggagtatca gacaggaggg gtaccactcc ttcctggcag cgtgggaacc gcttgtggta
+     7141 ggggatacta tacggcagcc aggagatcta gggaatctgg ccctgtacgt ccatcagcgt
+     7201 tccagtatgg aggaccacct tagggtaact aagtcgccac tgaagatcga ggacttgctg
+     7261 ccccgaactg agggagggga gaatgagagg agaatgttcc tagaattaac tggaatagcc
+     7321 aagatgacag ggtacccaat actaaaagca gataagctcc ttgatcagct cagggaacat
+     7381 ggtactagat accctgagac tattgaaccg acagtcgtta atacagttgt ggctatctgt
+     7441 cggagagact ggatgctgag ttacttcaga aagaaggggt gctatccgaa attagtatct
+     7501 tatcctgtag aattcaaagg attcatagac aagaacaagg aacctcaaga gaagtatatg
+     7561 acgatgtacg acttatgggg ctccgtaaca ttcgggaaga cacttaattt caattacagc
+     7621 cctgatctag cagagataac taaggactcg gcttgcgcag tcgagttcca ggaatggccg
+     7681 agcacctttg acaggtgtgc gttccagtat ctgtacgata aagatccacc ccggactccg
+     7741 agggtgaagt cccaccgtcg agtaatagat gcctttataa ctgctgaacc tgacctgcta
+     7801 aaaaaggaga tgaacaagag agaaaggggg gcaatggata tgaaggacaa gataatcatc
+     7861 cagtgtggga aggagctgga actgaaagag gacacaggga gggcgtttac gaaacagact
+     7921 gccactcaaa ggtactttca agtatcgcta gaatctaaca ccgcagacgg gatcttccca
+     7981 tatgtagacg agcagtcaat gacagagagt gagacagcta ttgcaaacaa acacatgtct
+     8041 caggttaagg ccatgggagg gacatctgag ttcgtcagtt tagatcttac caagtggtgc
+     8101 ttgaggcata ggcaagtcat gatccgtcca atcggaagaa tgtacgacga gatctttggc
+     8161 ctgaacggca tatatgagaa tagtcacctg ttcttttgtg gtgttcccac cttttgcaat
+     8221 aacaggttct ctcctcctga ttatgatagt caaggcccta tacctgggcc gttctacttg
+     8281 gaggatttct gcggagggtg tgagggaatg catcagaaga agtggactca ctttaccata
+     8341 ggcgtcataa aacttgcgtt agagaggtgt aaaatgaagg gcacaatcat gggccaaggg
+     8401 gacaaccagg tcatccttct gcactacagc atggaggatc ttcccaataa agatgtaatg
+     8461 agggctgctt ttcttcgaac ctgcgagact tactttgagg cagttggaca taggctaaag
+     8521 cctcaagaga cgtggtactc aagtaagcta cacgaatatg gaaaacaacg gatctacaac
+     8581 ggaatgtcga ttacaatggc tacaaagaaa gcaaccaagt gtattcctga tataaatgat
+     8641 gggcttttct caataccatc gtctatatca acattaaaca cgactacaga atctatcgcc
+     8701 aaaggtagca tagaccccga tgcagccttc ctgatgaacc aaatgctggt ggcaaattac
+     8761 ctgtgcagga ggaaattaaa cttcgattgc tccatgaacc ccgaggatgc cgtcgcaaca
+     8821 tcgctcctgt ttcctgccga tttcggaggt ctacctttgt caacttactc atctcatgct
+     8881 gtaaggggcc acgacgaccc ggtaactaca tggctaggga tagcaatgac actcaaggag
+     8941 catttcccgg cccgatacag gaccgtcatg aacgtgtgga ggatgaggcc taactccccc
+     9001 gcatcatctg ctttggagag aacaaggctc tatgaggatc cctttagcct aaacataagg
+     9061 agcctcccgt cagccgaatc tgagatacgg cagcacacac tcgcgttcct caagtccgca
+     9121 gcagttacca atccctgcat taagaaactg tactcaacag atgtctcggt cagttactca
+     9181 gagcttatac gcatacttga tacgatggag ccatgctacc cccagtttgc aaatgccatt
+     9241 ctgaaagata gcaatgccgg gatagggaag atgctccagg caaagctcac caactcaaaa
+     9301 acaattgaga aggcaactgt ttcttacacc caagtatctc tcattgattt gataaaagag
+     9361 aaaaatgcag agctgtcgcg agagctatcc cggaggttaa gctctaacaa cttctcaaca
+     9421 aacacccggt atttttctgt gatctgccct tatgaattag cagagaaact caggaaggat
+     9481 agctggggaa agaattttat aggattgtcc aaagccccct actaccacca agttgtgctc
+     9541 aaggacattg acgctgccac cgaggatgag cggaataggt caattgtaat taagctatca
+     9601 gatcaggctc gtgaagggca cccttacttc tctaccgggt tcggacctta caaaccatat
+     9661 gtcggaagca ggacaaagga gaaggtaacc aaaccgacca ttgacttaac agaaaagaca
+     9721 agttacacta gggccttcaa gcgcttaggg aagctcaaga cctggctaca gatcatctca
+     9781 gcccctaacc tgacatcact catagataga ttgctgtgcg aaaagcttga attgatagtt
+     9841 ctccctgact gtgctgatga catcagtggt gtatttgcaa agattagatc agggaatatc
+     9901 ttccaccgac tctcgactga tgtggagaga tctagcgccc agatcaactc ccttgttacc
+     9961 atcccaagcc atttcagcca gtccagcaac ctgctccaag gcatgtcgca agacggggaa
+    10021 gattactcga tattcttcca aaagatatac gctgagaata tggcggctct gtctctagga
+    10081 tcgagaataa agccaggcag tctgcctccg gtctgcgtcg cgatactcca gtgcagaagc
+    10141 tgcactcatg tccttccaga ccctgacttt gatatcaagc ctcagaatgt cactgttgaa
+    10201 acgcccataa tgctcgactc caaatctact cccgttcttc ctgcttctaa tcttgatacg
+    10261 tccttgttgt tcaatattag cattggcctc gacttggctc agaatgtgga cgacaacttc
+    10321 aaagcgaatc atcagggcca cacatcgttc tcatcaacag tagtagttaa gaagggcaaa
+    10381 gtatcggtga atgatttcaa gagatgtgac cttctggtaa tcttgttgtc catgatctac
+    10441 tatagcacgc attgtcatag aatcttgttc ggtcgggatg agcttctgag gaagtcgtct
+    10501 aacgatctgt ccttttcgta tgtagcagat ctcatcacgg agtcagatcg cagggaggcc
+    10561 ctatttgaac tactaggcag ggaggtatcc gagcacacaa tggtgacaaa gtcggagagg
+    10621 atgtcggcat acatagcccg gtcaattctt ccattctaca agacgaacat cgaaatagtg
+    10681 gtgcagaaga tactcccgat ccaattctta gaggatatgc gatcttggag actaaagcat
+    10741 gcagtcctag ccctgatcgg cttttgtagg cagaatagac tctaccctaa agtagatgaa
+    10801 ggaacaagac agaacgcctt aatgtggaac atgtatcagg tcaaaaaggc cttcggtgtc
+    10861 aagcacactg tagtgcgaat agccagagag tccatattga cagagtggcg ggctgcccct
+    10921 acaataacgt atcgaccacc aacggcagct cggagagagg tgtttctgcc ggacactgct
+    10981 taccctttgg ccgaggcgga tgcttaccat cggctgcggt ttttaaatca gcaaggtcca
+    11041 ctctgctacc cgttcttatc ttttctgagc cggtctatag tattcatctc gtccgcggca
+    11101 tcaaagtacc tagaatgcct ggctgcagtc agattcttcg acaaccacaa gtataaagat
+    11161 ggagttgttc tgtctctcgc ggagggatcc gggggggttc aaaatacact cctcacgcta
+    11221 cttccaaata gtgaggggat gtacaacacg tggatgaacc caaatattga taatcgagac
+    11281 tgtgcaacgg atgtcaaggc gcctgcatgc gtggtatcag gactcactgg agttgctaga
+    11341 tcgcacgaac ttgcattcgg tgagaccaat attctgtctc actccttcct agaaaaactg
+    11401 gagaggtgct gtaaggacaa gaacatcctc gtcgttacta tggatgctga gagtatgatg
+    11461 cacagcacga acatcgagtt cgtggataag ttgttcccag tcgtactagg ttttcatccc
+    11521 ctcatagtga tctttaagat gtttaactat ggctctctag gtgatcagat taaaggagtg
+    11581 agaggcatgt accctgatta cgattttgta ttctttaagc cgataagcag taaccctgtg
+    11641 ggaagagaga tattcctcat tggggcgagg ttaggagagg gaatggccct tgacccttta
+    11701 aagaggaatg agtatacaca attgtcttac acaggcaatc taagtggtct ggatagctta
+    11761 tccttcgaat cgtatgtcgg tgtgtccttg cgtatgagga gctacttctc gagcttcttt
+    11821 gtcatggctt cggcctccta tggggataga ccacttgtgg agggggcatg tgggctaatt
+    11881 tgtaggattc agctagcagc actcagcgca tccattgacc gggttcataa taatgaagat
+    11941 gaccctgatg ttcacacagt aattcgggca tgcgggacaa acgagtggct ctcaaacaaa
+    12001 cttccggatt atactttcct acagatcatg ttctcatacc catcaatgac actcaagcag
+    12061 atgcttgcca ccttggagaa atgtagcctg actggaagga tgagggagtt cagggctgcc
+    12121 atggggaaca ccgaggtgca gattccgcta ttaaaaatca atattagtgg tggagatttc
+    12181 ttggagaagt ggaaggacgt caaattttac atgaggaatt gggggggtac ttgccgatgt
+    12241 acatttaacg ttagggtaat tccacatgga gtccgaagcc tctcctttca catagacaag
+    12301 tcactagagg attcaggagt ccttccgatg gggcaaagga taagattgac acagcgatca
+    12361 aaggagcgct tcaacccacc tattctttcg ctagaatagt tgtacgagct ctcaacaata
+    12421 gagaagactc acttttaaag ggcccgccta atctagtttt ttttgtttgt tttttgatat
+    12481 accttaatcc tatcccactc ccccccatca ggagattctg ggagagaact catatgcctc
+    12541 agcacatgtg tgcctaatgg ccacgtttgt tagtcgaggc ttatagtttc agggtatctg
+    12601 gagtattgat tacactctgc tctcctgtga gatacttgtt tgatacataa taattttgta
+    12661 cataattctg tctacaaatg tcgcatatct actatcaata agtgggtggt gccccttcca
+    12721 cgcctcggat aaaagaggcg gaaaaatata gggtctcttg ctcttgtcat atccctcgat
+    12781 agtagaggag ctcttagcaa gttgacccat gcacttagaa aggcttgagt gtataattcc
+    12841 cgcacgaata aatgggcagc taggcagtgt gtagagttgt ttgtttg
+//
+
+LOCUS       PV646267                3111 bp    RNA     linear   ENV 21-MAY-2025
+DEFINITION  MAG: Guadeloupe mosquito virus isolate Poza Rica segment RNA1,
+            complete sequence.
+ACCESSION   PV646267
+VERSION     PV646267.1
+DBLINK      BioProject: PRJNA1260027
+            BioSample: SAMN48384945
+            Sequence Read Archive: SRR33466369
+KEYWORDS    ENV; Metagenome Assembled Genome; MAG.
+SOURCE      Guadeloupe mosquito virus (mosquitoe metagenome)
+  ORGANISM  Guadeloupe mosquito virus
+            Viruses.
+REFERENCE   1  (bases 1 to 3111)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Viruses that persistently infect colonized Aedes aegypti are
+            transmitted to offspring with high efficiency
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 3111)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-MAY-2025) Department of Microbiology, Immunology, and
+            Pathology, Colorado State University, 200 West Lake St, 1682 Campus
+            Delivery, Fort Collins, CO 80523, USA
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Spades v. 3.15.4
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..3111
+                     /organism="Guadeloupe mosquito virus"
+                     /mol_type="genomic RNA"
+                     /isolate="Poza Rica"
+                     /isolation_source="mixed sex pool of adult Aedes aegypti
+                     mosquitoes in a laboratory colony"
+                     /host="Aedes aegypti"
+                     /db_xref="taxon:2607735"
+                     /segment="RNA1"
+                     /environmental_sample
+                     /geo_loc_name="USA"
+                     /collection_date="Jul-2022"
+                     /collected_by="T. Dunham"
+                     /metagenome_source="mosquitoe metagenome"
+                     /note="metagenomic"
+     CDS             71..1972
+                     /codon_start=1
+                     /product="putative serine protease"
+                     /protein_id="XTQ03830.1"
+                     /translation="METVNVIYTTVSDAVGYISIPLQVVALMMSAIMMSFVVNPLNKA
+                     MLAVSFYVQTGFLLKYIWSLAPSIEGIIHERLSETYSKVHMETLETFLLDYKVYLMAI
+                     ACGFVILLSSYIYVEVRNWWGKDHRVFVVPNGQAGAGTYVSEKAMPGSSFEVAKVLPT
+                     FQAMVMASLDGITYHVMGQCFWVDEGLVTAAHVIEGFEYLCIYKDEEKRIEVGPKTFE
+                     IGNGDYAVCRNPTLITQKLGLSKAKFARLAVEKDAGLSVNITAMGKRTIGFLDRHPQF
+                     GYVRYSGSTIKGFSGAPYYFGRTIFGMHLGSDSKNLGYDGAFLKTELKPSRVIRNQLN
+                     LRTEDSASFLEQQLERYEEVEYSRSPYNPDEYKVRIGGMYHIVDEEVLSTVLKRRSAK
+                     RAQGDLQYLAEQAEVGPLIDLEAVTTKGDLIRSQQSGQKQHQELSTETDPIIAMTKGL
+                     LSEFGKTSVYVPPEPKSKDQGTCTSCESCGAYIYWGESRDIPETPTADAKKAEDLPLA
+                     PRNAMTFNDSENLIRAPAVVVGARGMEYQRESVQSHDLPRCKKMDCMCQKPLETCLME
+                     SRTLTRAPPKEASARTVRNKNRRMRRQQQKKELEQFKQLYGPIPHGGATSHPQQIPTN
+                     GLIGNSIKH"
+     CDS             1714..3039
+                     /codon_start=1
+                     /product="RNA-dependent RNA polymerase"
+                     /protein_id="XTQ03831.1"
+                     /translation="MQENGLHVPETFGDLPYGIPYIDACSAKRSFRTHCQKQKQTDAP
+                     PTAEERTRAVQAALRTYSAWRCDLTSAADPHKWFDREFNKALEEIDMDSTPGYCILTL
+                     LGSTNAQIFGWNGICCDPDRVSMVREHVKLRFNELLAGKAVSDCIKVFVKQEPHKMKK
+                     IQEGTYRLISAVSLIDTFIDRILFAWIARAQMDSVGETPCLIGWSPVRGGWRKIVNRF
+                     GNQAVNCLDRSAWDWTVQGYLVDLWILFLENLPVNPPDWWLKMMKLRFKLLFEEVWFQ
+                     FEDGTRVKQATRGVMKSGCYLTILLNSLSQSLLHYVVNSRCGKPMTMKQPYSIGDDTV
+                     QEAMDWLLDYVRHLEILGITVKGAKVQHWVEFAGFCFDGKTCYPAYWQKHLFNLKYTQ
+                     NLGETLRSYQYLYVNEPVMYEFVCRVARELGPRFVLPKIEALDIMNQPN"
+ORIGIN      
+        1 aaagtattaa ataaatgatt tgatatccca acttttcatt taaataccga attcctaact
+       61 gtaaaacgag atggaaactg tgaatgttat ttacaccact gtgagtgacg cggtaggata
+      121 tatttccata ccactgcagg tagtcgcctt aatgatgtca gctataatga tgtcatttgt
+      181 ggtgaacccg ttgaataaag ccatgttggc ggtgtccttc tacgtacaaa ccggatttct
+      241 tttaaaatac atatggagcc ttgcgccatc gattgaaggg ataatccacg agcgattgtc
+      301 agagacgtat tctaaagtgc atatggaaac tttggaaacg tttttattag actataaggt
+      361 ctatttaatg gctatagcat gtggttttgt aatccttctt tcgagttata tatatgttga
+      421 ggtaagaaat tggtggggaa aagaccaccg tgtgtttgtg gtgcctaatg gccaagctgg
+      481 agctggcact tatgtcagtg agaaagctat gccgggaagt tcttttgagg tggctaaagt
+      541 tctgcctact ttccaggcta tggtaatggc atcgttagat gggattactt atcacgttat
+      601 gggtcagtgt ttctgggtcg atgagggctt agtgacagca gcccacgtga ttgagggttt
+      661 tgaatatttg tgtatctaca aggatgaaga gaaacgcatc gaagtaggac caaaaacatt
+      721 cgagatcggc aatggggatt acgcagtatg tcgcaatcca acactgataa cgcaaaaatt
+      781 gggtttgagt aaagcaaagt ttgcgaggct ggcggtcgaa aaagatgccg gcttgagtgt
+      841 taacatcaca gccatgggaa agagaacgat aggattccta gacagacatc cacaattcgg
+      901 gtatgttcgt tatagtggaa gcaccattaa aggatttagt ggagcgcctt actatttcgg
+      961 caggaccata tttggaatgc atctggggtc ggactctaag aaccttggtt atgatggggc
+     1021 attcttgaaa actgaactca agcccagtcg ggttataaga aaccagttaa atttaagaac
+     1081 tgaagatagt gcaagttttc tagagcagca gttagagcgt tatgaagaag tagagtattc
+     1141 tagatctccg tataaccccg atgaatataa ggttaggatt ggagggatgt atcatattgt
+     1201 tgatgaggaa gtgttgagta ccgtcttaaa gagaagatcc gctaagagag cacaggggga
+     1261 tttacaatat ttggctgaac aagctgaagt tgggcccctc attgatctcg aagctgtaac
+     1321 cactaaggga gaccttatta ggtctcaaca gagtggacaa aaacagcacc aggagctttc
+     1381 tactgagacg gatccgataa tagccatgac taaagggcta ttgtcagaat ttggcaaaac
+     1441 ctcagtgtac gttcctccag aacctaagag taaagaccaa gggacatgca ctagttgtga
+     1501 gtcttgtggc gcctatatat attggggaga gtctagggat attcctgaaa cgcctactgc
+     1561 ggatgccaag aaagcggaag atttaccttt agcgccgagg aatgctatga cgtttaatga
+     1621 ttcggaaaac ctgatcaggg ctccagctgt agttgttggg gcccgtggca tggaatatca
+     1681 gagggaaagt gtacagagcc acgacttgcc aagatgcaag aaaatggatt gcatgtgcca
+     1741 gaaacctttg gagacctgcc ttatggaatc ccgtacattg acgcgtgctc cgccaaaaga
+     1801 agcttccgca cgcactgtca gaaacaaaaa cagacggatg cgccgccaac agcagaagaa
+     1861 agaactagag cagttcaagc agctctacgg acctattccg catggaggtg cgacctcaca
+     1921 tccgcagcag atccccacaa atggtttgat agggaattca ataaagcact agaggagata
+     1981 gatatggata gcactcctgg ctactgtatt ttgactcttt taggctctac gaatgcgcaa
+     2041 atctttggct ggaatggtat atgctgtgat ccggatagag ttagtatggt acgagagcat
+     2101 gtcaaattaa ggttcaatga gttgttggca ggtaaagctg tgagcgattg tattaaggtt
+     2161 tttgtgaagc aagagccgca taaaatgaag aaaattcagg aaggtactta tcgcttgata
+     2221 agcgccgtta gcttaattga tacctttatt gacagaatct tgttcgcttg gatagccaga
+     2281 gctcaaatgg attccgttgg agagacgcca tgtctcatcg ggtggagtcc agttagaggc
+     2341 ggatggcgta agatagtgaa caggtttggc aaccaagctg taaattgttt agatagatca
+     2401 gcttgggact ggactgtaca aggctattta gttgatcttt ggatattgtt tttggaaaat
+     2461 ttaccagtga atcctccaga ctggtggctt aagatgatga aattacgttt taagctactg
+     2521 tttgaagagg tttggtttca gttcgaagac ggaacaagag taaagcaggc aacgcgagga
+     2581 gtaatgaaga gtggttgcta tctaactatt ttgttaaata gtcttagcca gagtctctta
+     2641 cattacgtag tcaacagtag atgtgggaag cccatgacca tgaaacaacc atactcgata
+     2701 ggtgatgaca cggtacagga agctatggat tggcttctag actatgttag gcaccttgag
+     2761 atattgggaa tcacggtcaa aggagctaaa gtccagcatt gggttgaatt cgcggggttc
+     2821 tgttttgacg ggaaaacttg ttatccggca tactggcaaa aacatctttt taaccttaag
+     2881 tatacgcaaa atcttgggga gactttgcgt agttatcagt atttgtacgt caatgagcct
+     2941 gtgatgtacg aatttgtgtg tagagtggct cgtgagttag gtcctcgttt cgtcttgcct
+     3001 aagatagaag cactagacat aatgaatcaa ccaaattgat cttatgtcaa gttctcttct
+     3061 atctaatggt gagtgaaacg ggatgagttg gcaaacaata gtgggatggg c
+//
+
+LOCUS       PV646271                3098 bp    RNA     linear   ENV 21-MAY-2025
+DEFINITION  MAG: Guadeloupe mosquito virus isolate Tapachula segment RNA1,
+            complete sequence.
+ACCESSION   PV646271
+VERSION     PV646271.1
+DBLINK      BioProject: PRJNA1260027
+            BioSample: SAMN48384946
+            Sequence Read Archive: SRR33466368
+KEYWORDS    ENV; Metagenome Assembled Genome; MAG.
+SOURCE      Guadeloupe mosquito virus (mosquitoe metagenome)
+  ORGANISM  Guadeloupe mosquito virus
+            Viruses.
+REFERENCE   1  (bases 1 to 3098)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Viruses that persistently infect colonized Aedes aegypti are
+            transmitted to offspring with high efficiency
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 3098)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-MAY-2025) Department of Microbiology, Immunology, and
+            Pathology, Colorado State University, 200 West Lake St, 1682 Campus
+            Delivery, Fort Collins, CO 80523, USA
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Spades v. 3.15.4
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..3098
+                     /organism="Guadeloupe mosquito virus"
+                     /mol_type="genomic RNA"
+                     /isolate="Tapachula"
+                     /isolation_source="mixed sex pool of adult Aedes aegypti
+                     mosquitoes in a laboratory colony"
+                     /host="Aedes aegypti"
+                     /db_xref="taxon:2607735"
+                     /segment="RNA1"
+                     /environmental_sample
+                     /geo_loc_name="USA"
+                     /collection_date="Jul-2022"
+                     /collected_by="T. Dunham"
+                     /metagenome_source="mosquitoe metagenome"
+                     /note="metagenomic"
+     CDS             57..1958
+                     /codon_start=1
+                     /product="putative serine protease"
+                     /protein_id="XTQ03836.1"
+                     /translation="METVNVIYTTVSDAVGYISIPLQVVALMMSAIMMSFVVNPLNKA
+                     MLAVSFYVQTGFLLKYIWSLAPSIEGIIHERLSETYSKVHMETLETFLLDYKVYLMAI
+                     ACGFVILLSSYIYVEVRNWWGKDHRVFVVPNGQAGAGTYVSEKAMPGSSFEVAKVLPT
+                     FQAMVMASLDGITYHVMGQCFWVDEGLVTAAHVIEGFEYLCIYKDEEKRIEVGPKTFE
+                     IGNGDYAVCRNPTLITQKLGLSKAKFARLAVEKDAGLSVNITAMGKRTIGFLDRHPQF
+                     GYVRYSGSTIKGFSGAPYYFGRTIFGMHLGSDSKNLGYDGAFLKTELKPSRVIRNQLN
+                     LRTEDSASFLEQQLERYEEVEYSRSPYNPDEYKVRIGGMYHIVDEEVLSTVLKRRSAK
+                     RAQGDLQYLAEQAEVGPLIDLEAVTTKGDLTRSQQSGQKQHQELSTETDPIIAMTKGL
+                     LSEFGKTSVYVPPEPKSKDQGTCTSCESCGAYIYWGESRDIPETPTADAKKAEDLPLA
+                     PRNAMTFNDSENLLRAPAVVVGARGMEYQRESVQSHDLPRCKKMDCMCQKPLETCLME
+                     SRTLTRAPPKEASARTVRNKNRRMRRQQQKKELEQFKQLYGPIPHGGATSHPQQIPTN
+                     GLIGNSIKH"
+     CDS             1700..3025
+                     /codon_start=1
+                     /product="RNA-dependent RNA polymerase"
+                     /protein_id="XTQ03837.1"
+                     /translation="MQENGLHVPETFGDLPYGIPYIDACSAKRSFRTHCQKQKQTDAP
+                     PTAEERTRAVQAALRTYSAWRCDLTSAADPHKWFDREFNKALEEIDMDSTPGYCILTL
+                     LGSTNAQIFGWNGICCDPDRVSMVREHVKLRFNELLAGKAVSDCIKVFVKQEPHKMKK
+                     IQEGTYRLISAVSLIDTFIDRILFAWIARAQMDSVGETPCLIGWSPVRGGWRKIVNRF
+                     GNQAVNCLDRSAWDWTVQGYLVDLWILFLENLPVNPPDWWLKMMKLRFKLLFEEVWFQ
+                     FEDGTRVKQATRGVMKSGCYLTILLNSLSQSLLHYVVNSRCGKPMTMKQPYSIGDDTV
+                     QEAMDWLLDYVRHLEILGITVKGAKVQHWVEFAGFCFDGKTCYPAYWQKHLFNLKYTQ
+                     NLGETLRSYQYLYVNEPVMYEFVCRVARELGPRFVLPKIEALDIMNQPN"
+ORIGIN      
+        1 atgatttgat atcccaactt ttcatttaaa taccgaattc ctaactgtaa aacgagatgg
+       61 aaactgtgaa tgttatttac accactgtga gtgacgcggt aggatatatt tccataccac
+      121 tgcaggtagt cgccttaatg atgtcagcta taatgatgtc atttgtggtg aacccgttga
+      181 ataaagccat gttggcggtg tccttctacg tacaaaccgg atttctttta aaatacatat
+      241 ggagccttgc gccatcgatt gaagggataa tccacgagcg attgtcagag acgtattcta
+      301 aagtgcatat ggaaactttg gaaacgtttt tattagacta taaggtctat ttaatggcta
+      361 tagcatgtgg ttttgtaatc cttctttcga gttatatata tgttgaggta agaaattggt
+      421 ggggaaaaga ccaccgtgtg tttgtggtgc ctaatggcca agctggagct ggcacttatg
+      481 tcagtgagaa agctatgccg ggaagttctt ttgaggtggc taaagttctg cctactttcc
+      541 aggctatggt aatggcatcg ttagatggga tcacttatca cgttatgggt cagtgtttct
+      601 gggtcgatga gggcttagtg acagcagctc acgtgattga gggttttgaa tatttgtgta
+      661 tctacaagga tgaagagaaa cgcatcgaag taggaccaaa aacattcgag atcggcaatg
+      721 gggattacgc agtatgtcgc aatccaacac tgataacgca aaaattgggt ttgagcaaag
+      781 caaagtttgc gaggctggcg gtcgaaaaag atgccggctt gagtgttaac atcacagcca
+      841 tgggaaagag aacgatagga ttcctagata gacatccaca atttgggtat gttcgttata
+      901 gtggaagcac cattaaagga tttagtggag cgccttacta tttcggcagg accatatttg
+      961 gaatgcatct ggggtcggac tctaagaacc ttggttatga tggggcattc ttgaaaactg
+     1021 aactcaagcc cagtcgggtt ataagaaacc agttaaattt aagaactgaa gatagtgcaa
+     1081 gttttctaga gcagcagtta gagcgttatg aagaagtaga gtactctaga tctccgtata
+     1141 accccgatga atataaggtt aggattggag ggatgtatca tattgtcgat gaggaagtgt
+     1201 tgagtaccgt cttaaagaga agatccgcta agagagcaca gggggattta caatatttgg
+     1261 ctgaacaagc tgaagttggg cccctcattg atctcgaagc tgtaaccact aaaggagacc
+     1321 ttactaggtc tcaacagagt ggacaaaaac agcaccagga gctttctact gagacggacc
+     1381 cgataatagc tatgactaaa gggctattgt cagaatttgg caaaacctca gtgtacgttc
+     1441 ctccagaacc taagagtaaa gaccaaggga catgcactag ttgtgagtct tgtggcgcct
+     1501 atatatattg gggagagtct agggatattc ctgaaacgcc tactgcggat gccaagaaag
+     1561 cggaagattt acctttagcg ccgaggaatg ctatgacgtt taatgattcg gaaaacctgc
+     1621 tcagggctcc agctgtagtt gttggggccc gtggcatgga atatcagagg gaaagtgtac
+     1681 agagccacga cttgccaaga tgcaagaaaa tggattgcat gtgccagaaa cctttggaga
+     1741 cctgccttat ggaatcccgt acattgacgc gtgctccgcc aaaagaagct tccgcacgca
+     1801 ctgtcagaaa caaaaacaga cggatgcgcc gccaacagca gaagaaagaa ctagagcagt
+     1861 tcaagcagct ctacggacct attccgcatg gaggtgcgac ctcacatccg cagcagatcc
+     1921 ccacaaatgg tttgataggg aattcaataa agcactagag gagatagata tggatagcac
+     1981 tcctggctac tgtattttga ctcttttagg ttctacgaat gcgcaaatct ttggctggaa
+     2041 tggtatatgc tgtgatccgg atagagttag tatggtacga gagcatgtca aattaaggtt
+     2101 caatgagttg ttggcaggta aggctgtgag cgattgtatt aaggtttttg tgaagcaaga
+     2161 gccgcataaa atgaagaaaa ttcaggaagg tacttatcgc ttgataagcg ccgttagctt
+     2221 aattgatacc tttattgaca gaatcttgtt cgcttggata gccagagctc agatggattc
+     2281 cgtcggagag acgccatgtc tcatcgggtg gagtccagtt agaggcggat ggcgtaagat
+     2341 agtgaacagg tttggcaacc aagctgtaaa ttgtttagat agatcagctt gggactggac
+     2401 tgtacaaggc tatttagttg atctttggat attgtttttg gaaaatttac cggtgaatcc
+     2461 tccagactgg tggcttaaga tgatgaaact acgttttaag ctactgtttg aggaggtttg
+     2521 gtttcagttc gaagacggaa caagagtaaa gcaggcaacg cgaggagtaa tgaagagtgg
+     2581 ttgctattta actattttgt taaatagtct tagccagagt ctcttacatt acgtagtcaa
+     2641 tagtagatgt gggaagccca tgaccatgaa acaaccatac tcgataggtg atgacacggt
+     2701 acaggaagct atggattggc ttctagacta tgttaggcac cttgagatat tgggaatcac
+     2761 ggtcaaagga gctaaagtcc agcattgggt tgaattcgcg gggttctgtt ttgacgggaa
+     2821 aacttgttat ccggcatact ggcaaaaaca tctttttaac cttaagtata cgcaaaatct
+     2881 tggggagact ttgcgtagtt atcagtattt gtacgtcaat gagcctgtga tgtacgaatt
+     2941 tgtgtgtaga gtggctcgtg agttaggtcc tcgtttcgtc ttgcctaaga tagaagcact
+     3001 agacataatg aatcaaccaa attgatccta tgtcaagttc tcttctatct aatggtgagt
+     3061 gaaacgggat gagttggcaa acaatagtgg gatgggct
+//
+
+LOCUS       PV646269                1702 bp    RNA     linear   ENV 21-MAY-2025
+DEFINITION  MAG: Verdadero virus isolate Poza Rica segment RNA1, complete
+            sequence.
+ACCESSION   PV646269
+VERSION     PV646269.1
+DBLINK      BioProject: PRJNA1260027
+            BioSample: SAMN48384945
+            Sequence Read Archive: SRR33466369
+KEYWORDS    ENV; Metagenome Assembled Genome; MAG.
+SOURCE      Verdadero virus (mosquitoe metagenome)
+  ORGANISM  Verdadero virus
+            Viruses; Riboviria; Orthornavirae; Pisuviricota; Duplopiviricetes;
+            Durnavirales; Partitiviridae.
+REFERENCE   1  (bases 1 to 1702)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Viruses that persistently infect colonized Aedes aegypti are
+            transmitted to offspring with high efficiency
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1702)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-MAY-2025) Department of Microbiology, Immunology, and
+            Pathology, Colorado State University, 200 West Lake St, 1682 Campus
+            Delivery, Fort Collins, CO 80523, USA
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Spades v. 3.15.4
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1702
+                     /organism="Verdadero virus"
+                     /mol_type="genomic RNA"
+                     /isolate="Poza Rica"
+                     /isolation_source="mixed sex pool of adult Aedes aegypti
+                     mosquitoes in a laboratory colony"
+                     /host="Aedes aegypti"
+                     /db_xref="taxon:2759333"
+                     /segment="RNA1"
+                     /environmental_sample
+                     /geo_loc_name="USA"
+                     /collection_date="Jul-2022"
+                     /collected_by="T. Dunham"
+                     /metagenome_source="mosquitoe metagenome"
+                     /note="metagenomic"
+     CDS             46..1680
+                     /codon_start=1
+                     /product="RNA-dependent RNA polymerase"
+                     /protein_id="XTQ03834.1"
+                     /translation="MSYEAKYMKTLPSREGYPVDLRKAGTDRIAEAFTRKHFGDKVVD
+                     DVTGKFHRATLTSAEMNDDFMKFDRRHVPMIKQDPVYFSILQTLREELVPEKKIIPFT
+                     TGGAWAAPEFPKDKSPGLPYRELGYKTKGEVLDHKSNRNEIMATWYAVGAGNVHHLPD
+                     TMIFYRAQICKTDANKIRAVFGYPLTVFSEEVRWVYPLMRYLKTCTNDFPIAYGLEMA
+                     NGGMQYINEMCNRSPPGSTFVINDYRMFDKTVPPWLIRDAFSILADCFDMGRVESSDG
+                     LIWEVDAEKSLLRFKRMMRYFINTPVRLNSGERFMKQGGIPSGSGWTNIVGSILNAII
+                     TRYAVYNTTGSLPFADIYMGDDSFVVVEGPVNLEDLATVVEENFGVILNTDKSWVTTS
+                     SVNVHFLGYYNLDGVAFKPQDTIIASFIYPERKPDDVQTTCARGLGQLWSSLGSRSAQ
+                     KWLELVQDIMETHSISSQWIEDYLHRYPNRFRFLKTLGLNPVELGLPEPSLMGVVTIV
+                     EPSPIALRQFKSRYRNLKYLYSRYNEEPLPQLELEE"
+ORIGIN      
+        1 gaatattcta ttaggaaaag gctggaagcc gccaaccgta tttaaatgag ttacgaggct
+       61 aagtatatga aaacccttcc ctcgagggag ggatacccag ttgacctaag aaaggccggt
+      121 accgatcgga ttgccgaagc cttcacaagg aaacactttg gtgacaaagt agtagatgat
+      181 gtgacaggaa agtttcacag ggcgacctta acatcagctg agatgaacga cgactttatg
+      241 aagtttgatc gtcgtcacgt tccaatgata aaacaagacc ctgtgtactt ttccatcctc
+      301 cagacactcc gtgaagagtt agtacctgag aagaagataa tccccttcac caccggtgga
+      361 gcgtgggcag cgccagaatt cccaaaggac aaaagtcctg gtttacctta tcgtgaacta
+      421 ggatacaaga caaaagggga agtccttgac cataagagta atcgaaacga aatcatggcc
+      481 acgtggtacg cagtaggagc aggtaacgtg caccatttac cagacacgat gattttctac
+      541 cgagcacaga tctgtaaaac agatgctaac aaaatccgtg cagtgtttgg ttacccacta
+      601 actgttttta gtgaggaggt gcgttgggtg tatccactca tgcgttatct gaagacgtgt
+      661 acaaacgatt tccctatagc gtacggccta gaaatggcga atggtggaat gcagtatatc
+      721 aatgaaatgt gtaatcgttc accccccgga tcaaccttcg tgatcaacga ttatcgcatg
+      781 tttgataaga ctgttccacc ctggctcata cgtgatgcat tctctatttt agcagactgt
+      841 ttcgatatgg gtcgtgtcga aagctcagat ggtttaatat gggaagttga tgcggagaag
+      901 agcttgctac gctttaaacg catgatgcgc tacttcataa atactcctgt tagattgaat
+      961 agtggtgaga gattcatgaa acaaggcggt attccctcag gttctggttg gactaacatc
+     1021 gtcggcagca tactaaacgc gatcattaca agatatgctg tttacaacac aactggatcc
+     1081 ctacccttcg ctgacattta catgggcgat gactccttcg ttgtggttga aggacccgtt
+     1141 aacctcgaag atttagcaac agtagttgaa gaaaatttcg gggtgatact gaatacagat
+     1201 aagagttggg tgaccacatc ttctgttaac gtccactttc tcgggtatta caatcttgac
+     1261 ggtgtcgcgt ttaaacctca agatactatt attgcgtcct tcatataccc tgaaagaaag
+     1321 ccggacgatg ttcagactac ttgtgctcgt ggtctgggac agttgtggtc atcgttggga
+     1381 agtagaagtg ctcaaaagtg gttggaattg gtccaagata ttatggaaac acacagcatt
+     1441 tcctcccagt ggattgaaga ctatctccac agatacccaa atcgattcag atttttgaag
+     1501 accttaggct taaatcctgt cgagttaggg ctcccggagc ctagtttgat gggggttgtt
+     1561 accattgtag aaccctcccc aatcgcgctt aggcagttca agtcgaggta cagaaatttg
+     1621 aaatatctgt attcacgcta caacgaagaa cctctaccac agttggaatt ggaggaataa
+     1681 taaatacgcg ctggtaacgt ac
+//
+
+LOCUS       PV646268                1626 bp    RNA     linear   ENV 21-MAY-2025
+DEFINITION  MAG: Guadeloupe mosquito virus isolate Poza Rica segment RNA2,
+            complete sequence.
+ACCESSION   PV646268
+VERSION     PV646268.1
+DBLINK      BioProject: PRJNA1260027
+            BioSample: SAMN48384945
+            Sequence Read Archive: SRR33466369
+KEYWORDS    ENV; Metagenome Assembled Genome; MAG.
+SOURCE      Guadeloupe mosquito virus (mosquitoe metagenome)
+  ORGANISM  Guadeloupe mosquito virus
+            Viruses.
+REFERENCE   1  (bases 1 to 1626)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Viruses that persistently infect colonized Aedes aegypti are
+            transmitted to offspring with high efficiency
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1626)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-MAY-2025) Department of Microbiology, Immunology, and
+            Pathology, Colorado State University, 200 West Lake St, 1682 Campus
+            Delivery, Fort Collins, CO 80523, USA
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Spades v. 3.15.4
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1626
+                     /organism="Guadeloupe mosquito virus"
+                     /mol_type="genomic RNA"
+                     /isolate="Poza Rica"
+                     /isolation_source="mixed sex pool of adult Aedes aegypti
+                     mosquitoes in a laboratory colony"
+                     /host="Aedes aegypti"
+                     /db_xref="taxon:2607735"
+                     /segment="RNA2"
+                     /environmental_sample
+                     /geo_loc_name="USA"
+                     /collection_date="Jul-2022"
+                     /collected_by="T. Dunham"
+                     /metagenome_source="mosquitoe metagenome"
+                     /note="metagenomic"
+     CDS             81..743
+                     /codon_start=1
+                     /product="ORF1 protein"
+                     /protein_id="XTQ03832.1"
+                     /translation="MSKQLKKQLASLTAQVAAMKVAKPQPNASAKKRRNRRNKKRGGA
+                     AGPSGVSADGRITVQRAELLFEIKVAKGSSSTSYYEALQPTSTRMTWLKTLSGSFSQI
+                     IWHSVRLEYRPAVGAMKDGSLVVGVDWDPTTTVPSKSKVQSCTPNFQVPVWQKKELTL
+                     PASRLQSRKYYALSDSGDIPMIDKAPCEVLAYLACSSNKDEEQYFGDIWIHYKVTLQG
+                     PK"
+     CDS             798..1574
+                     /codon_start=1
+                     /product="ORF2 protein"
+                     /protein_id="XTQ03833.1"
+                     /translation="MVREVTLYEVRAIVRTKYEPQHKQTSGYYKPFEIQMANRDMITY
+                     AAAAEVLVNGTDLTIEDNYSVSHDDSKVDNVSEIQCASRPPTWNVEPVGLVHIGLSLK
+                     SPYFPKIAMFDFTVHFVSNRNIFVPKALKEVNVAISESAKIKVIGPVMNLFNSQAPRS
+                     DNWFMIKFCQLIEILDPTAVINVNIVINQTYMDWRWDGDMVLDITPIITFYNSVTSLL
+                     HFREGEGESSVANSSESFESYEESPSSSVLSDEFQVVDHY"
+ORIGIN      
+        1 gaataaagaa attagtaagt gatttatgct tccttggtta gcccttatat aactgagttt
+       61 aattgcttta ttttaacaca atgagtaaac agttgaagaa acagcttgca tctttaactg
+      121 ctcaagtagc tgcgatgaaa gttgctaaac cgcaacccaa cgcttctgct aagaaacggc
+      181 gcaataggcg caataagaaa cgtggaggag ccgctggccc gagcggggtt tctgctgatg
+      241 gacgtataac cgttcagaga gctgagctcc tgttcgagat taaggtggcc aaaggtagtt
+      301 cctccacatc ttattatgaa gccttgcagc cgacctcgac ccgaatgacg tggctgaaga
+      361 ctctgagtgg tagtttctct cagataattt ggcattccgt gagactagag tatcgccccg
+      421 ctgtgggggc gatgaaagat ggctctctag tcgtcggagt cgactgggac cccacgacga
+      481 ccgtgcctag taaaagcaag gtccaaagtt gtactcctaa ctttcaggtt ccagtatggc
+      541 agaagaagga gttgactctc ccagcgtctc ggttgcagag tcgtaagtat tatgctctct
+      601 cagattcagg ggatataccc atgatagaca aagccccttg tgaggttttg gcttacttgg
+      661 cttgttcctc gaataaagat gaggaacagt actttggaga catctggatc cactataagg
+      721 taaccctgca ggggcctaaa tagggagacg agacgccccc cccaccacct ccaggaccta
+      781 gtgtgtttga ttatcacatg gttcgggagg taaccctata tgaagtgcgg gccattgtaa
+      841 gaactaaata tgagccccaa cataaacaga cttctggata ttataaacct tttgaaatcc
+      901 agatggcgaa tagggatatg ataacgtacg cagcggcggc tgaggtttta gtcaatggaa
+      961 ctgatttaac tattgaggat aattacagcg tttctcacga cgattctaaa gtggataacg
+     1021 tgagtgaaat tcaatgcgct tcgagacccc cgacatggaa tgttgaacct gtgggattgg
+     1081 tgcacattgg tttatctttg aaaagtccgt actttccgaa gatagcaatg ttcgatttta
+     1141 cggttcattt cgtgtcaaat aggaacattt ttgttcctaa ggctcttaaa gaagtgaacg
+     1201 ttgctatttc tgagagcgcg aagatcaagg ttattggtcc tgtaatgaac cttttcaata
+     1261 gtcaagctcc taggagcgat aattggttca tgataaagtt ttgtcagttg atagaaatct
+     1321 tagatccaac agcggtaata aatgttaaca tcgtcatcaa tcaaacttat atggattgga
+     1381 gatgggatgg tgacatggtg ttggatatta cgccgataat tacgttttat aactctgtta
+     1441 cgtctctgtt gcactttagg gagggggagg gtgagagttc cgtagcgaac agtagcgagt
+     1501 cgtttgaaag ttatgaggaa tccccatcct caagtgtttt aagcgacgag tttcaagttg
+     1561 tggaccacta ttagtttgcc aacgtgtcgt taagtgctcg acagtaacta agcgcgccaa
+     1621 ccaagt
+//
+
+LOCUS       PV646272                1615 bp    RNA     linear   ENV 21-MAY-2025
+DEFINITION  MAG: Guadeloupe mosquito virus isolate Tapachula segment RNA2,
+            complete sequence.
+ACCESSION   PV646272
+VERSION     PV646272.1
+DBLINK      BioProject: PRJNA1260027
+            BioSample: SAMN48384946
+            Sequence Read Archive: SRR33466368
+KEYWORDS    ENV; Metagenome Assembled Genome; MAG.
+SOURCE      Guadeloupe mosquito virus (mosquitoe metagenome)
+  ORGANISM  Guadeloupe mosquito virus
+            Viruses.
+REFERENCE   1  (bases 1 to 1615)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Viruses that persistently infect colonized Aedes aegypti are
+            transmitted to offspring with high efficiency
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1615)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-MAY-2025) Department of Microbiology, Immunology, and
+            Pathology, Colorado State University, 200 West Lake St, 1682 Campus
+            Delivery, Fort Collins, CO 80523, USA
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Spades v. 3.15.4
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1615
+                     /organism="Guadeloupe mosquito virus"
+                     /mol_type="genomic RNA"
+                     /isolate="Tapachula"
+                     /isolation_source="mixed sex pool of adult Aedes aegypti
+                     mosquitoes in a laboratory colony"
+                     /host="Aedes aegypti"
+                     /db_xref="taxon:2607735"
+                     /segment="RNA2"
+                     /environmental_sample
+                     /geo_loc_name="USA"
+                     /collection_date="Jul-2022"
+                     /collected_by="T. Dunham"
+                     /metagenome_source="mosquitoe metagenome"
+                     /note="metagenomic"
+     CDS             82..744
+                     /codon_start=1
+                     /product="ORF1 protein"
+                     /protein_id="XTQ03838.1"
+                     /translation="MSKQLKKQLASLTAQVAAMKVAKLQPNASAKKRRNRRNKKRGGA
+                     VGPSGVSADGRITVQRAELLFEIKVAKGSSSTSYYEALQPTSTRMTWLKTLSGSFSQI
+                     IWHSVRLEYRPAVGAMKDGSLVVGVDWDPTTTVPSKSKVQSCTPNFQVPVWQKKELTL
+                     PASRLQSRKYYALSDSGDIPMIDKAPCEVLAYLACSSNKDEEQYFGDIWIHYKVTLQG
+                     PK"
+     CDS             799..1575
+                     /codon_start=1
+                     /product="ORF2 protein"
+                     /protein_id="XTQ03839.1"
+                     /translation="MVREVTLYEVRAIVRTKYEPQHKQTSGYYKPFEIQMANRDMITY
+                     AAAAEVLVNGTDLTIEDNYSVSHDDSKVDNVSEIQCASRPPTWNVEPVGLVHIGLSLK
+                     SPYFPKIAMFDFTVHFVSNRNIFVPKALKEVNVAISESAKIKVIGPVMNLFNSQAPRS
+                     DNWFMIKFCQLIEILDPTAVINVNIVINQTYVDWRWDGDMVLDITPIITFYNSVTSLL
+                     HFREGEGESSAANSSESLESYEESPASSVLSDEFQVVDHY"
+ORIGIN      
+        1 gaataaagaa attagtaagt gattttatgc ttccttggtt agcccttata taactgagtt
+       61 taattgcttt attttaacac aatgagtaaa cagttgaaga aacagcttgc atctttaact
+      121 gctcaagtag ctgcgatgaa ggttgccaaa ctgcaaccta acgcttctgc taagaaacgg
+      181 cgcaataggc gcaataagaa acgtggagga gccgttggcc cgagcggggt ttctgctgat
+      241 ggacgtatta ccgttcagag agctgagctc ctgttcgaga ttaaggtggc caaaggtagt
+      301 tcttccacgt cttattatga agccttgcag ccgacttcga cccgaatgac gtggctaaag
+      361 actctgagtg gtagtttctc tcagataatt tggcattccg tgagactaga gtatcgccct
+      421 gctgtggggg cgatgaaaga tggctctcta gtcgtcggag tcgactggga ccctacgacg
+      481 accgtgccta gtaaaagcaa ggtccaaagt tgtactccta actttcaggt cccagtatgg
+      541 cagaagaagg agttgactct cccagcgtct cggttgcaga gtcgtaagta ttatgctctt
+      601 tcagattcag gggatatacc catgatagac aaagcccctt gtgaggtttt ggcctacttg
+      661 gcttgttcct cgaataagga tgaggaacag tacttcggag acatctggat ccactataag
+      721 gtaaccctgc aggggcctaa atagggagac gagacgcccc ccccattacc tccaggacct
+      781 agtgtgtttg attaccacat ggttcgggag gtaaccctat atgaagtgcg ggccattgta
+      841 agaactaaat atgagcccca acataaacag acttctggat attataaacc ttttgagatc
+      901 cagatggcga acagggatat gataacgtat gcagcggcgg ctgaggtttt agtcaatgga
+      961 accgatttaa ctattgagga taattatagc gtttctcacg atgattcgaa agtggacaac
+     1021 gtgagtgaaa ttcaatgcgc ttcgagaccc ccgacatgga atgttgaacc tgtaggattg
+     1081 gtgcacattg gtttatcttt gaaaagtccg tattttccga agatagcgat gtttgatttt
+     1141 acggttcatt tcgtgtcaaa taggaacatt tttgttccta aggctcttaa agaagtgaac
+     1201 gttgctattt ctgagagcgc gaagatcaag gttattggtc ctgtaatgaa tcttttcaat
+     1261 agtcaagctc ctaggagcga taattggttc atgataaagt tttgtcagtt gatagaaatc
+     1321 ttagatccaa cagcggtaat aaatgttaac atcgtcatca accaaaccta tgtggattgg
+     1381 agatgggatg gtgacatggt gttggatatt acgccaataa ttacgttcta taactctgtt
+     1441 acgtctctgt tgcactttag ggagggggag ggcgagagtt ccgcagcgaa cagtagcgag
+     1501 tcgcttgaaa gttatgagga atccccagcc tcaagtgttt taagcgacga gtttcaagtt
+     1561 gtggaccact attagtttgc caacgtgtcg ttaagtgctc gacagtaact aagcg
+//
+
+LOCUS       PV646270                1526 bp    RNA     linear   ENV 21-MAY-2025
+DEFINITION  MAG: Verdadero virus isolate Poza Rica segment RNA2, complete
+            sequence.
+ACCESSION   PV646270
+VERSION     PV646270.1
+DBLINK      BioProject: PRJNA1260027
+            BioSample: SAMN48384945
+            Sequence Read Archive: SRR33466369
+KEYWORDS    ENV; Metagenome Assembled Genome; MAG.
+SOURCE      Verdadero virus (mosquitoe metagenome)
+  ORGANISM  Verdadero virus
+            Viruses; Riboviria; Orthornavirae; Pisuviricota; Duplopiviricetes;
+            Durnavirales; Partitiviridae.
+REFERENCE   1  (bases 1 to 1526)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Viruses that persistently infect colonized Aedes aegypti are
+            transmitted to offspring with high efficiency
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1526)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-MAY-2025) Department of Microbiology, Immunology, and
+            Pathology, Colorado State University, 200 West Lake St, 1682 Campus
+            Delivery, Fort Collins, CO 80523, USA
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Spades v. 3.15.4
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1526
+                     /organism="Verdadero virus"
+                     /mol_type="genomic RNA"
+                     /isolate="Poza Rica"
+                     /isolation_source="mixed sex pool of adult Aedes aegypti
+                     mosquitoes in a laboratory colony"
+                     /host="Aedes aegypti"
+                     /db_xref="taxon:2759333"
+                     /segment="RNA2"
+                     /environmental_sample
+                     /geo_loc_name="USA"
+                     /collection_date="Jul-2022"
+                     /collected_by="T. Dunham"
+                     /metagenome_source="mosquitoe metagenome"
+                     /note="metagenomic"
+     CDS             <1..1433
+                     /codon_start=3
+                     /product="putative capsid protein"
+                     /protein_id="XTQ03835.1"
+                     /translation="PVIRKRLVSRPFIVNMENSIDNKAAASAAFSEPRPKKKFTFKPR
+                     KGPISRDEPSRQADPRIRRKPEVDGEPDFSPKNLSTSFTTPKNDPCDIDAFSVADLSA
+                     LGFLKRVPELRLNYSGYFDLIESIYRDMMSQDRYWIRGVTEAMWTYYCTMLLWERLYF
+                     VRAHQNEIPLTAYIDFKSNMPTGICIPKAIAVYLSAIGPVRDPNSRKWHVSVPEIDDA
+                     AVNGVAGFFGAITDATHHIYGSTPSPGVAAYSVLYEAANPPGVEMWRLPVGITPAADL
+                     HALQPTRALLGYVPRTVPITQEIRNIYTELGIEAVYDGDIQDLNDIAFGRNFNGIPFC
+                     IELLRHVSTKVAGSKMPSIIGPIESEVGSQSQIGYVVANDDQMPRNSRPTQGIVSTRS
+                     YTQLVALRATAVAIFKPRVEYANIPRNYIYRFERDVVPPAWVATLNTQFNYGRPEWIN
+                     LDTFGLSEVDGRAVVSEYVGNINSRR"
+ORIGIN      
+        1 cacctgtgat taggaaaaga ctggtaagtc gcccttttat tgttaatatg gaaaactcga
+       61 ttgacaataa agccgccgct tccgcggcat tttcagagcc acgaccaaag aagaagttca
+      121 ccttcaaacc gcgaaaggga cccatctcac gagatgaacc ctctcgccag gcggatccac
+      181 gcatccgtcg taaaccagaa gtggatgggg agccggattt ttctcccaaa aatctatcca
+      241 ctagtttcac cacgcctaag aacgacccct gcgatataga cgcttttagc gttgcagact
+      301 tatcggcgtt gggattcctc aaacgtgtac cggagttacg gttaaattac tccggatatt
+      361 tcgatctcat cgaatccatt taccgggaca tgatgtccca agatcgttat tggattcgcg
+      421 gcgtaacaga agcaatgtgg acgtactact gcacaatgct tttgtgggag agattgtact
+      481 tcgttagagc gcaccaaaac gagatacctc tgacggcata cattgatttt aaatcaaaca
+      541 tgcccacagg aatttgcatt cctaaggcga tcgccgtgta cctttccgcg atcggacctg
+      601 tcagagatcc aaactcgaga aaatggcatg taagcgtccc tgagattgac gacgctgctg
+      661 tcaatggtgt agcaggattt ttcggagcta tcactgatgc aacgcaccat atttatggta
+      721 gcacgccatc accaggagta gctgcgtatt ctgtactcta cgaagctgca aatccacccg
+      781 gagttgagat gtggcgactt ccggtaggaa taacaccggc cgcagaccta catgctctcc
+      841 agcctacgcg agctttactc gggtacgtac caagaaccgt cccgataact caagagatca
+      901 gaaatatcta taccgaactt ggaatcgaag cggtttacga tggtgacatt caagatttga
+      961 atgatattgc atttgggcgg aactttaacg ggattccctt ctgtatcgaa ctactcagac
+     1021 acgtgtcgac gaaagtcgca gggtctaaaa tgccttcgat catcggaccc attgagagtg
+     1081 aagtcggttc ccaatcgcaa attggatacg tggtcgctaa cgacgaccag atgccccgaa
+     1141 actcacgtcc gacgcaagga attgtgtcaa ctaggtccta tacccagttg gttgcgcttc
+     1201 gcgccacagc tgttgctatc tttaagcctc gagtagaata tgctaatata cctcgaaatt
+     1261 acatctacag atttgagaga gacgtcgtcc ctcctgcttg ggttgcaacg ctgaatacac
+     1321 agttcaatta tggtcggcca gaatggatca atttagatac gtttggatta agtgaagttg
+     1381 atggaagggc cgtggtcagt gaatatgttg gaaacataaa ttcacgtcgt tagatggttt
+     1441 tctgagagct ccccctgaag gaaaacaaag gtaaacccgc aaggaaaagc gtaacccccc
+     1501 cacatgagaa gataggaagc cggggg
+//
+
+LOCUS       PV646266                1414 bp    RNA     linear   ENV 21-MAY-2025
+DEFINITION  MAG: Chaq-like virus isolate Poza Rica genomic sequence.
+ACCESSION   PV646266
+VERSION     PV646266.1
+DBLINK      BioProject: PRJNA1260027
+            BioSample: SAMN48384945
+            Sequence Read Archive: SRR33466369
+KEYWORDS    ENV; Metagenome Assembled Genome; MAG.
+SOURCE      Chaq-like virus (mosquitoe metagenome)
+  ORGANISM  Chaq-like virus
+            Viruses; Riboviria; Orthornavirae; Pisuviricota; Duplopiviricetes;
+            Durnavirales; Partitiviridae.
+REFERENCE   1  (bases 1 to 1414)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Viruses that persistently infect colonized Aedes aegypti are
+            transmitted to offspring with high efficiency
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1414)
+  AUTHORS   Dunham,T.J. and Stenglein,M.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-MAY-2025) Department of Microbiology, Immunology, and
+            Pathology, Colorado State University, 200 West Lake St, 1682 Campus
+            Delivery, Fort Collins, CO 80523, USA
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: Spades v. 3.15.4
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1414
+                     /organism="Chaq-like virus"
+                     /mol_type="genomic RNA"
+                     /isolate="Poza Rica"
+                     /isolation_source="mixed sex pool of adult Aedes aegypti
+                     mosquitoes in a laboratory colony"
+                     /host="Aedes aegypti"
+                     /db_xref="taxon:2759331"
+                     /environmental_sample
+                     /geo_loc_name="USA"
+                     /collection_date="Jul-2022"
+                     /collected_by="T. Dunham"
+                     /metagenome_source="mosquitoe metagenome"
+                     /note="metagenomic"
+     CDS             462..1337
+                     /codon_start=1
+                     /product="hypothetical protein"
+                     /protein_id="XTQ03829.1"
+                     /translation="MSGNRRFRPKKSHSSAVTRQELSGMKMKVPENPPEVTYQPWNQA
+                     TIVDNFNNKVVCTVHSLTRQIWDQLDPNHHGFKPCDEDNTKSEFRILIKIQTIRAWAL
+                     AGKMIALSVEDFLVPNKDKAAVDQLCGIVDTGNANHTPALGYRLPIAHQNAVHRDSKD
+                     EFGLQHLFQIQCDGPAICYIGILWRFDGPSKLPTFNRCVEQMVRDIRFTSTNTNRKVH
+                     SLDERLKKVNEQLDDLIDKQPSIISELSNEIPIGAAAVTFAAKDTIVDLFSELKALRT
+                     TLSPASSFDFVADSE"
+ORIGIN      
+        1 tttttaataa ggttcaaagg tcattgcctt ctgtagggaa cagtaaattc ccatacgtgt
+       61 agaaaagtat acccatctta ctacactagt ctgcgattat caaattcggg taaatcaaac
+      121 tatttcgcta agagatttta aagcttgatt ctagaatcaa ttcctggaga gggccctaac
+      181 gggtaaatac ttaagtttta acttctctga tttagtttgc cgacactcgg ggtagtccag
+      241 gccttgaaac taaccatttc aagccgtttg aaacgtagcg gagctacttt caaggtcatt
+      301 cggaatctat tgaatgtaca tcaattgtac cacccgcgaa acactgcacg ctaagcaatt
+      361 aatttgcgaa acttctgaca ttcacattga tcagtcctcg ttttggttga ttgttatcgc
+      421 cctcgtattg ttaactaggt ctatagttca tctctatcag catgtccgga aaccgcagat
+      481 ttcggcccaa gaaatcccac tcctccgccg ttacacggca agaactgagc ggaatgaaga
+      541 tgaaagtacc tgagaatcca cctgaagtga cctaccaacc atggaaccag gctactattg
+      601 ttgacaattt taacaataaa gttgtatgta cggtccacag cctaactagg cagatttggg
+      661 atcaattgga ccctaaccat catgggttta aaccatgtga cgaggacaat acgaagagtg
+      721 aattccgtat actgatcaaa attcagacca tccgtgcgtg ggcattagcg gggaagatga
+      781 tagctctttc tgttgaagat ttccttgttc ctaacaagga taaggccgcc gtggatcagc
+      841 tgtgtgggat agtcgacacg ggtaacgcta atcatactcc agctcttggt tatagattac
+      901 ccatagccca tcaaaatgct gtacaccgcg attcaaagga tgagtttggt ttacaacatc
+      961 tttttcaaat tcaatgcgat ggtccagcta tatgctacat aggcatatta tggcgatttg
+     1021 acggaccgtc aaaactaccg acatttaata gatgcgtcga gcaaatggtg agagacatta
+     1081 gatttactag tactaacaca aatagaaagg tacactcatt agatgaacga ctgaagaaag
+     1141 tgaatgaaca gttagatgat ctaattgaca aacaaccttc tataattagc gaactttcca
+     1201 atgagatccc aattggagcc gcagctgtaa cctttgcagc taaggatact atagtagatc
+     1261 tattttctga acttaaggcc ctcagaacaa ctctctctcc tgcttctagt tttgactttg
+     1321 tcgccgattc cgaataacgt atatatagtc gtagctcaag aaaccatatc ccaacttcgt
+     1381 aaagtttcaa gagtgattat atattgacca tgca
+//
+
+

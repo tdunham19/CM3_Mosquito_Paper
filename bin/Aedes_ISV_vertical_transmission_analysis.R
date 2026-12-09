@@ -17,10 +17,12 @@ if (!interactive()) {
   # if running from Rscript
   args           = commandArgs(trailingOnly=TRUE)
   qpcr_input     = args[1]
+  lod_input      = args[2]
   output_dir     = "./"
 } else {
   # if running via RStudio
   qpcr_input     = "../data/all_qPCR_data.xlsx"
+  lod_input      = "../paper/rds/max_cts_for_positive_call.RDS"
   output_dir     = "../paper/"
 }
 
@@ -43,11 +45,48 @@ if (!dir.exists(text_output_dir))  { dir.create(text_output_dir) }
 # ------------------------
 # ************************************************************************************************
 
+
+# read in information about assay limits of detection (LOD)
+assay_lod <- readRDS(lod_input)
+
 # read in all data
 df <- read_excel(qpcr_input)
 
-# make a boolean version of infected (character)
-df <- df %>% mutate(infected_boolean = if_else(Infected == "Positive", T, F))
+# -----------------------------------
+# Join in limit of detection cutoffs
+# -----------------------------------
+# make virus target names match those used for main qPCR data
+assay_lod <-
+assay_lod %>% mutate (
+  Virus_target = 
+    recode_values(target,
+                  "GMV_RNA_1" ~ "Guadeloupe Mosquito Virus",
+                  "anphevirus" ~ "Aedes Anphevirus",
+                  "verdadero_virus_RNA_1" ~ "Verdadero Virus",
+                  "GMV_RNA_2" ~ "GMV_RNA_2",
+                  "actin_5C" ~ "actin5C",
+                  "verdadero_virus_RNA_2" ~ "veradero_virus_RNA_2",
+                  default = NA
+    )
+)
+
+# join in limits of detection
+df <- left_join(df, assay_lod)
+
+# keep track of single actin LOD
+df$actin_lod <- assay_lod %>% filter(target == "actin_5C") %>% pull(max_ct_for_pos_call)
+  
+# --------------------------------------------------
+# make positive/negative calls and store as a Boolean
+# --------------------------------------------------
+# to be called as a legit infection, this sample must:
+# - have a positive call from melting point analysis (Tm_Pos_Neg) 
+# - have actin Ct below actin Ct limit of detection
+# - have virus Ct below corresponding limit of detection 
+df <- df %>% mutate(infected_boolean = if_else(Tm_Pos_Neg == "Positive" & 
+                                                 Virus_Ct <= max_ct_for_pos_call &
+                                                 Actin_Ct <= actin_lod, 
+                                               T, F))
 
 # what was infected parent colony?
 df <- df %>% mutate(infected_parent_colony = case_when(
@@ -83,7 +122,7 @@ output_text
 df <- df %>%
   group_by(Name, Replicate, Sex, Virus_target) %>%
   mutate(mosquito_number = row_number())
-  
+
 # ------------------------------
 # calculate prevalences by group 
 # ------------------------------
@@ -99,7 +138,7 @@ df_group_sizes <- df %>%
 print(filter(df_group_sizes, n != 12), n=40)
 
 df_positives_per_group <- df %>%
-  filter(Infected == "Positive") %>%
+  filter(infected_boolean) %>%
   group_by(Name, Replicate, Strain, Sex, Stage, Transmission_mode, Virus_target) %>% 
   summarize(n_positive = n(), .groups="drop")
 
@@ -140,14 +179,14 @@ y_axis_min <- 1e-5
 y_axis_max <- 1e+4
 
 # Replace negative values with the lowest point on plot (negative)
-df <- df %>% mutate(Viral_Load = if_else(Infected != "Positive", y_axis_min, Viral_Load))
+df <- df %>% mutate(Viral_Load = if_else(infected_boolean, Viral_Load, y_axis_min))
 
 # merge in prevalence info into main DF
 df <- left_join(df, df_prevalence_by_group)
 
 # calculate average loads per group
 df_load_per_group <- df %>%
-  filter(Infected == "Positive") %>%
+  filter(infected_boolean) %>%
   group_by(Name, Strain, Sex, Stage, Transmission_mode, Virus_target) %>% 
   summarize(mean_load   = mean(Viral_Load),
             median_load = median(Viral_Load),
@@ -189,7 +228,6 @@ df_offspring_m <- df_offspring %>% select(infected_boolean,
 full_model <- glmer(infected_boolean ~ 
                       Virus_target + 
                       Offspring_sex + 
-                      # Infected_parent_colony + 
                       Non_infected_parent_colony + 
                       Transmission_mode + 
                       (1 | Cross_rep), 
@@ -793,6 +831,20 @@ saveRDS(gmv_model_table, file = paste0(table_output_dir, "gmv_model_table.RDS"))
 # create text for paper 
 # ---------------------
 
+# helper function that creates markdown-formatted scientific notation text output
+sci_notation <- function(value, digits) {
+  # start with sprintf scientific notation
+  t <- sprintf(paste0("%0.", digits, "e"), value)
+  # replace zero padding in exponent
+  t <- str_replace(t, "e0", "e")
+  t <- str_replace(t, "e-0", "e-")
+  t <- str_replace(t, "e\\+0", "e")
+  # switch to markdown superscript
+  t <- str_replace(t, "e", "×10^")
+  t <- str_replace(t, "$", "^")
+  t
+}
+
 # this function returns text about what fraction of mosquitoes (and corresponding %) were infected
 # by a particular virus
 create_prev_text <- function (a_Name = NA, 
@@ -935,14 +987,14 @@ create_levels_text(a_Virus_target = "Aedes Anphevirus",
 # ---------------------------
                             
 anphe_text_parent <- 
-  paste0("Nearly all tested adult mosquitoes in the Poza Rica colony were anphevirus-infected: ",
+  paste0("Nearly all tested adult mosquitoes in the Poza Rica colony were AeAV-infected: ",
          create_prev_text(a_Sex = "Male", a_Strain = "Poza Rica", 
                           a_Virus_target = "Aedes Anphevirus", a_Stage = "Starting Prevalence"),
          " of males and ",
          create_prev_text(a_Sex = "Female", a_Strain = "Poza Rica", 
                           a_Virus_target = "Aedes Anphevirus", a_Stage = "Starting Prevalence"),
          " of females were positive by RT-qPCR (**[@fig-anphe]**).",
-         " The mean level of anphevirus RNA in infected males and females was ",
+         " The mean level of AeAV RNA in infected males and females was ",
          create_levels_text(a_Sex = "Male", a_Strain = "Poza Rica", 
                             a_Virus_target = "Aedes Anphevirus", a_Stage = "Starting Prevalence"),
          "× and ",
@@ -960,13 +1012,13 @@ anphe_text_offspring <-
          create_prev_text(a_Strain = "Hybrid",
                           a_Virus_target = "Aedes Anphevirus", a_Stage = "Offspring", 
                           a_Transmission_mode = "maternal"),
-         " of the offspring of Poza Rica mothers tested positive for anphevirus RNA. ",
+         " of the offspring of Poza Rica mothers tested positive for AeAV RNA. ",
          "Transmission from infected fathers was less efficient: ", 
          create_prev_text(a_Strain = "Hybrid",
                           a_Virus_target = "Aedes Anphevirus", a_Stage = "Offspring", 
                           a_Transmission_mode = "paternal"),
          " of the offspring of infected fathers tested positive. ",
-         "The mean level of anphevirus RNA in infected offspring was similar for maternal ",
+         "The mean level of AeAV RNA in infected offspring was similar for maternal ",
          "and paternal transmission: ",
          create_levels_text(a_Strain = "Hybrid",
                             a_Virus_target = "Aedes Anphevirus", 
@@ -978,8 +1030,8 @@ anphe_text_offspring <-
                             a_Stage = "Offspring",
                             a_Transmission_mode = "paternal"),
          "× the level of actin mRNA, respectively. ",
-         "Offspring exhibited a bimodal distribution of anphevirus RNA levels (**[@fig-anphe]**). ",
-         "A subset of positive offspring had relatively high anphevirus RNA levels (higher than actin mRNA levels), ",
+         "Offspring exhibited a bimodal distribution of AeAV RNA levels (**[@fig-anphe]**). ",
+         "A subset of positive offspring had relatively high AeAV RNA levels (higher than actin mRNA levels), ",
          "and another subset had levels ~1000× lower. ",
          "Transmission efficiencies were similar in crosses involving uninfected parents from the New Orleans and the Vergel colonies (**[@fig-anphe]**)."
   )
@@ -1031,25 +1083,13 @@ summary(anphe_ht_model)
 coef(summary(anphe_ht_model))
 anphe_ep_pval <- coef(summary(anphe_ht_model))[2,4]
 
-# creates markdown-formatted scientific notation text output
-sci_notation <- function(value, digits) {
-  # start with sprintf scientific notation
-  t <- sprintf(paste0("%0.", digits, "e"), value)
-  # replace zero padding in exponent
-  t <- str_replace(t, "e0", "e")
-  t <- str_replace(t, "e-0", "e-")
-  t <- str_replace(t, "e\\+0", "e")
-  # switch to markdown superscript
-  t <- str_replace(t, "e", "×10^")
-  t <- str_replace(t, "$", "^")
-  t
-}
 
 anphe_text_vt_model <-  
-  paste0("We used logistic regression to model anphevirus ",
+  paste0("We used logistic regression to model AeAV ",
          "transmission (**[@tbl-anphe-model]**). ",
          "Models for vertical transmission contained transmission mode (maternal vs. paternal), ",
          "uninfected parent colony (New Orleans vs. Vergel), and offspring sex as fixed effects. ",
+         "Offspring infection status (positive/negative) was the modeled outcome variable. ",
          "Models that included replicate as a random effect were not significantly better fitting. ",
          "For vertical transmission, transmission mode was the only significant predictor variable, ",
          "with offspring more likely to be infected via maternal transmission (p = ",
@@ -1065,7 +1105,8 @@ anphe_text_ht_model <-  paste0(
          "with females more likely to test positive following exposure to infected fathers (p = ",
          sci_notation(anphe_ep_pval, digits = 1),
          " ; **[@tbl-anphe-model]**). ",
-         "The higher prevalence in females may reflect possible sexual transmission during mating."
+         "The higher prevalence in females may reflect possible sexual transmission during mating ",
+         "or detection of sperm- or seminal fluid-associated viral RNA in spermathecae."
 )
 anphe_text_ht_model
 
@@ -1092,14 +1133,13 @@ verdadero_text_parent <-
          create_prev_text(a_Sex = "Female", a_Strain = "Poza Rica", 
                           a_Virus_target = "Verdadero Virus", a_Stage = "Starting Prevalence"),
          " of females were positive by RT-qPCR (**[@fig-verd]**).",
-         " The mean level of verdadero virus RNA 1 in infected males and females was ",
+         " The mean level of VEDV RNA 1 in infected males and females was ",
          create_levels_text(a_Sex = "Male", a_Strain = "Poza Rica", 
                             a_Virus_target = "Verdadero Virus", a_Stage = "Starting Prevalence"),
          "× and ",
          create_levels_text(a_Sex = "Female", a_Strain = "Poza Rica", 
                             a_Virus_target = "Verdadero Virus", a_Stage = "Starting Prevalence"),
-         "× the level of actin mRNA, respectively. ",
-         "Galbut virus, a related partitivirus that infects *Drosophila melanogaster*, also exhibits higher average RNA levels in infected males [@Cross_2020]."
+         "× the level of actin mRNA, respectively. "
   )
 
 verdadero_text_parent
@@ -1110,18 +1150,18 @@ max_verdadero_load <- verdadero_offspring %>% arrange(-Viral_Load) %>% head(1) %
 min_verdadero_load <- verdadero_offspring %>% arrange( Viral_Load) %>% head(1) %>% pull(Viral_Load)
 
 verdadero_text_offspring <- 
-  paste0("Like anphevirus, verdadero virus exhibited ", 
+  paste0("Like AeAV, VEDV exhibited ", 
          "biparental vertical transmission (**[@fig-verd]**). ",
          create_prev_text(a_Strain = "Hybrid",
                           a_Virus_target = "Verdadero Virus", a_Stage = "Offspring", 
                           a_Transmission_mode = "maternal"),
-         " of the offspring of Poza Rica mothers tested positive for verdadero virus RNA. ",
+         " of the offspring of Poza Rica mothers tested positive for VEDV RNA. ",
          "Paternal transmission was less efficient, with only ", 
          create_prev_text(a_Strain = "Hybrid",
                           a_Virus_target = "Verdadero Virus", a_Stage = "Offspring", 
                           a_Transmission_mode = "paternal"),
-         " of the offspring of Poza Rica fathers. ",
-         "The mean level of anphevirus RNA in infected offspring was similar for maternal ",
+         " of the offspring of Poza Rica fathers positive. ",
+         "The mean level of VEDV RNA in infected offspring was similar for maternal ",
          "and paternal transmission: ",
          create_levels_text(a_Strain = "Hybrid",
                             a_Virus_target = "Verdadero Virus", 
@@ -1133,18 +1173,22 @@ verdadero_text_offspring <-
                             a_Stage = "Offspring",
                             a_Transmission_mode = "paternal"),
          "× the level of actin mRNA, respectively. ",
-         "Despite these similar averages, levels of verdadero virus RNA ",
+         "Despite these similar averages, levels of VEDV RNA ",
          "in individual offspring spanned a broad range, from ",
          sci_notation(min_verdadero_load, digits = 1),
          " to ",
          sprintf("%0.0f", max_verdadero_load),
-         "× the levels of actin mRNA."
+         "× the levels of actin mRNA (**[@fig-verd]**). ",
+         "To confirm low-level detection of VEDV in some offspring, we performed RT-qPCR ",
+         "using primers that targeted both RNA1 and RNA2 (**[@supptab-primers;@suppfig-rna1-rna2]**). ",
+         "Detection of both RNAs was concordant and correlated across the range of viral RNA levels ",
+         "to each assay's limit of detection (**[@suppfig-rna1-rna2;@suppfig-qpcr-std]**)."
   )
 
 verdadero_text_offspring
 
 verdadero_text_horizontal <- 
-  paste0("Some New Orleans and Vergel parents tested positive for verdadero virus RNA following ",
+  paste0("Some New Orleans and Vergel parents tested positive for VEDV RNA following ",
          "cohabitation with opposite-sex Poza Rica parents (**[@fig-verd]**). ",
          create_prev_text(a_Strain_RegEx = "Orleans",
                           a_Virus_target = "Verdadero Virus", a_Stage = "After cohabitating"),
@@ -1152,7 +1196,7 @@ verdadero_text_horizontal <-
          create_prev_text(a_Strain_RegEx = "Vergel",
                           a_Virus_target = "Verdadero Virus", a_Stage = "After cohabitating"),
          " of Vergel parents were positive following cohabitation (**[@fig-verd]**). ",
-         "Verdadero virus RNA levels in these mosquitoes were low, on average ",
+         "VEDV RNA levels in these mosquitoes were low, on average ",
          create_levels_text(a_Virus_target = "Verdadero Virus", 
                             a_Strain_RegEx = "Orleans|Vergel",
                             a_Stage = "After cohabitating",
@@ -1173,20 +1217,16 @@ verdadero_ev_pval <- coef(summary(verdadero_ht_model))[3,4]
 
 verdadero_text_model <-  
   paste0(
-    "We modeled verdadero virus transmission as we had for AeAV (**[@tbl-verd-model]**). ",
-    "As with anphevirus, paternal vs maternal transmission was the only ",
+    "We modeled VEDV transmission as we had for AeAV (**[@tbl-verd-model]**). ",
+    "As with AeAV, paternal vs maternal transmission was the only ",
     "variable significantly predicting ",
-    "verdadero virus prevalance in offspring (**[@tbl-verd-model]**), ",
+    "VEDV prevalance in offspring (**[@tbl-verd-model]**), ",
     "with offspring more likely to be infected via maternal transmission (p = ",
     sci_notation(verdadero_tm_pval, 1),
     "). ",
-    " In contrast to AeAV, male adults were more likely to test positive for verdadero virus following ",
-    "exposure to infected Poza Rica females (p = ",
-    sci_notation(verdadero_em_pval, 1),
-    "). ",
     "Adults from the New Orleans colony were more likely to test positive ",
     "than those from the Vergel colony following cohabitation, indicating a ",
-    "possible role for mosquito genotype or behavior in susceptibility to verdadero virus infection ",
+    "possible role for mosquito genotype or behavior in susceptibility to VEDV infection ",
     " (p = ",
     sci_notation(verdadero_ev_pval, 1),
     "; **[@fig-verd]**; **[@tbl-verd-model]**). "
@@ -1235,13 +1275,22 @@ gmv_text_parent <-
     "agarose gel electrophoresis and Sanger sequencing. ",
     "The GMV sequences from the 4 colonies shared > 98.9% pairwise identity in the amplified region, but were not identical (**[@suppfig-gmv-msa]**). ",
     "We also performed qPCR without reverse transcription to confirm that low-level detection did not ",
-    "result from transcription of a GMV-like endogenized viral sequence [@Palatini_2017; @Whitfield_2017]. ",
+    "result from transcription of a GMV-like EVE and by showing that infected mosquitoes were ",
+    "positive for both GMV RNA 1 and RNA 2 (**[@suppfig-no-rt-qpcr; @suppfig-rna1-rna2]**) [@Palatini_2017; @Whitfield_2017]. "
+  )
+gmv_text_parent_p2 <- paste0(
     "The presence of GMV in all parental populations meant that it was not possible to ",
     "definitively determine whether infection ",
     "in offspring derived from maternal or paternal transmission. ",
-    "However, the much more highly infected Poza Rica and Tapachula parents were the likely source of infection."
+    "However, Poza Rica and Tapachula parents were infected at much higher levels and at much higher prevalence ",
+    "than New Orleans or Vergel mosquitoes (**[@fig-gmv;@suppfig-gmv]**). ",
+    "And New Orleans and Vergel populations were not apparently capable of producing highly-infected offspring ", 
+    "as evidenced by the lack of highly GMV-infected mosquitoes in these populations (**[@fig-gmv]**). ",
+    "We therefore concluded that high level detection of GMV in offspring almost certainly derived from ",
+    "infection from the highly-infected Poza Rica or Tapachula parents. " 
   )
 gmv_text_parent
+gmv_text_parent_p2
 
 
 gmv_text_offspring <-  paste0(
@@ -1310,6 +1359,9 @@ gmv_text_ht <- paste0(
   "was better fitting ",
   "than the fixed effect only model, reflecting increased variance in ",
   "prevalence between replicate crosses (**[@fig-gmv]**, **[@suppfig-gmv]**). ",
+  "Indeed, differences in prevalence from replicate crosses involving Tapachula fathers ",
+  "and New Orleans mothers were the only instance where replicate crosses produced noticably ",
+  "different outcomes (**[@suppfig-gmv]**). ",
   "New Orleans and Vergel females were more likely to test positive for GMV following ",
   "cohabitation, again reflecting sexual transmission as a candidate route of exposure ",
   "(**[@tbl-gmv-model]**; p = ",
@@ -1327,6 +1379,7 @@ gmv_text_ht
 # write out to a file for inclusion in main paper qmd document
 writeLines(c(
   gmv_text_parent, "\n", 
+  gmv_text_parent_p2, "\n", 
   gmv_text_offspring, "\n",
   gmv_text_model, "\n",
   gmv_text_ht, "\n"),
@@ -1376,11 +1429,11 @@ create_prev_plot <- function (a_Name = NA,
   if (!is.na(a_Virus_target))      { df_to_plot <- df_to_plot %>% filter(Virus_target == a_Virus_target) }
   
   p <- ggplot(df_to_plot) +
-    geom_point(aes(x = Sex, y = percent_positive, fill = Sex), shape = 21, size = 3, stroke = 0.25) +
+    geom_point(aes(x = Sex, y = percent_positive, fill = Sex), shape = 21, size = 2, stroke = 0.25) +
     geom_errorbar(aes(x = Sex, ymin = lower_conf_int, ymax = upper_conf_int, color = Sex), width = 0.1) +
     scale_fill_manual(values = c("Male" = male_color, "Female" = female_color)) +
     scale_color_manual(values = c("Male" = male_color, "Female" = female_color)) +
-    theme_bw(base_size = 13) +
+    theme_bw(base_size = 9) +
     ylim(c(0, 100)) +
     xlab("") +
     ylab("") +
@@ -1434,13 +1487,21 @@ create_levels_plot <- function (a_Name = NA,
   if (!is.na(a_Transmission_mode)) { df_to_plot <- df_to_plot %>% filter(Transmission_mode == a_Transmission_mode) }
   if (!is.na(a_Virus_target))      { df_to_plot <- df_to_plot %>% filter(Virus_target == a_Virus_target) }
   
+  # check that values do not exceeding ymax, and increase if necessary
+  max_observed_y = max(filter(df_to_plot, infected_boolean) %>% pull(Viral_Load) )
+  
+  while (max_observed_y > ymax) {
+    ymax <- ymax * 10
+  }
+  
   p <- ggplot() +
-    geom_jitter(data = filter(df_to_plot, Infected == "Positive"), 
-                aes(x = Sex, y = Viral_Load, fill = Sex), shape = 21, size = 3, stroke = 0.25, height = 0, width = 0.1) +
-    geom_jitter(data = filter(df_to_plot, Infected != "Positive"), 
-                aes(x = Sex, y = Viral_Load), shape = 21, size = 3, fill = "grey90", alpha = 0.5, stroke = 0.25, height = 0, width = 0.1) +
+    geom_jitter(data = filter(df_to_plot, infected_boolean), 
+                aes(x = Sex, y = Viral_Load, fill = Sex), shape = 21, size = 2, stroke = 0.25, height = 0, width = 0.1) +
+    # plot negative calls in grey
+    geom_jitter(data = filter(df_to_plot, !infected_boolean), 
+                aes(x = Sex, y = Viral_Load), shape = 21, size = 2, fill = "grey90", alpha = 0.5, stroke = 0.25, height = 0, width = 0.1) +
     scale_fill_manual(values = c("Male" = male_color, "Female" = female_color)) +
-    theme_bw(base_size = 13) +
+    theme_bw(base_size = 9) +
     scale_y_log10(limits = c(ymin, ymax)) +
     xlab("") +
     ylab("") +
@@ -1460,7 +1521,8 @@ create_levels_plot <- function (a_Name = NA,
 make_one_big_plot <- function(Parent1 = "Poza Rica", 
                               Parent2 = "New Orleans", 
                               Virus = "Aedes Anphevirus", 
-                              male_color = "blue", 
+ 
+                                                           male_color = "blue", 
                               female_color = "lightblue") {
   
   
@@ -1512,11 +1574,16 @@ make_one_big_plot <- function(Parent1 = "Poza Rica",
   l_p1 <- l_p1 + ylab("Viral RNA Levels in Infected Individuals\n(Viral RNA Relative to Actin RNA)") + theme(axis.text.y = element_text())
   
   # make a big plot with patchwork
-  big_p <- ((p_p1 | p_p2 | p_om | p_op | p_hf | p_hm) / (l_p1 | l_p2 | l_om | l_op | l_hf | l_hm)) 
+  big_p <- ((p_p1 | p_p2 | p_om | p_op | p_hf | p_hm) / 
+              (l_p1 | l_p2 | l_om | l_op | l_hf | l_hm)) +
+    plot_annotation(
+      theme = theme(plot.margin = margin(0, 0, 0, 0, "pt"))
+    )
+  
   
   # save as PDF
   plot_filename <- paste0(plot_output_dir, Parent1, "_×_", Parent2, "_", Virus, "_without_full_annotation.pdf")
-  ggsave(filename = plot_filename, plot = big_p,  width=10, height=7.5, units="in")
+  ggsave(filename = plot_filename, plot = big_p,  width=7.2, height=5, units="in", dpi=300)
   
   big_p
 }
@@ -1533,5 +1600,7 @@ make_one_big_plot("Poza Rica", "Vergel",      "Verdadero Virus", dark_maroon, li
 
 make_one_big_plot("Tapachula", "New Orleans", "Guadeloupe Mosquito Virus", dark_purple, light_purple)
 make_one_big_plot("Tapachula", "Vergel", "Guadeloupe Mosquito Virus", dark_purple, light_purple)
+
+
 
 

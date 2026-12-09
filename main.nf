@@ -9,8 +9,12 @@ workflow {
   main:
     
     // run code that generates papers and programmatically-generated text
-    data_ch = Channel.fromPath(params.qpcr_data, checkIfExists: true)
-    generate_figures_and_text(data_ch)
+    data_ch             = Channel.fromPath(params.qpcr_data,           checkIfExists: true)
+    std_curve_data_ch   = Channel.fromPath(params.qpcr_std_curve_data, checkIfExists: true)
+    gmv_rna1_rna2_data  = Channel.fromPath(params.gmv_rna1_rna2_data,  checkIfExists: true)
+    vedv_rna1_rna2_data = Channel.fromPath(params.vedv_rna1_rna2_data, checkIfExists: true)
+
+    generate_figures_and_text(data_ch, std_curve_data_ch, gmv_rna1_rna2_data, vedv_rna1_rna2_data)
 
     // run code to generate the .doc format paper 
     Channel.of( 
@@ -55,6 +59,8 @@ output {
     }
 }
 
+// TODO: it could be better to set this up as a workflow instead of a process
+//       in that case, would handle different R script calls as seperate processes
 process generate_figures_and_text {
 
   // this custom docker/singularity container includes
@@ -63,6 +69,9 @@ process generate_figures_and_text {
 
   input:
     path qPCR_data
+    path qPCR_std_curve_data
+    path gmv_rna1_rna2_data
+    path vedv_rna1_rna2_data
 
   output:
     path "figures", emit: figures
@@ -71,11 +80,24 @@ process generate_figures_and_text {
 
   script:
   """
+    # these R scripts are in the bin dir so nextflow will be able to find them
+    # and have executable permissions so can be run and have Rscript shebang lines
+
+    # run R script that analyzes qPCR standard curve data 
+    # and creates related supplemental figure and limit of detection output
+    qPCR_standard_curve_analysis.R $qPCR_std_curve_data
+
+    # run R script that analyzes GMV and verdadero virus RNA1/RNA2 concordance
+    # and creates related supplemental figure   
+    # note that the rds/max_cts_for_positive_call.RDS file is created by the qPCR_standard_curve_analysis.R script
+    # it would be better to handle this as process outputs 
+    qPCR_RNA1_RNA2_concordance_analysis.R $gmv_rna1_rna2_data $vedv_rna1_rna2_data rds/max_cts_for_positive_call.RDS
+
     # run R script that does main analysis heavy-lifting 
     # this script is in the bin dir so nextflow will be able to find it
     # and it has executable permissions so can be run 
     # it has a Rscript shebang
-    Aedes_ISV_vertical_transmission_analysis.R $qPCR_data
+    Aedes_ISV_vertical_transmission_analysis.R $qPCR_data rds/max_cts_for_positive_call.RDS
   """
 }
 
